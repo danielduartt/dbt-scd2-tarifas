@@ -1,0 +1,25 @@
+version: 2
+
+snapshots:
+  - name: snp_tarifas_atual
+    relation: source('raw', 'tarifas_atual')
+    config:
+      unique_key: id_tarifa
+      strategy: check
+      check_cols: ["valor_tarifa"]
+      dbt_valid_to_current: "cast('9999-12-31' as timestamp)"
+    data_tests:
+      - dbt_utils.mutually_exclusive_ranges:
+          arguments:
+            lower_bound_column: dbt_valid_from
+            upper_bound_column: dbt_valid_to
+            partition_by: id_tarifa
+            gaps: not_allowed
+    columns:
+      - name: id_tarifa
+        data_tests:
+          - not_null
+      - name: dbt_scd_id
+        data_tests:
+          - unique
+          - not_null
