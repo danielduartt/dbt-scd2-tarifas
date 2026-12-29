@@ -19,3 +19,5 @@ models:
   tarifas_scd2:
     staging:
       +materialized: view
+    marts:
+      +materialized: table
