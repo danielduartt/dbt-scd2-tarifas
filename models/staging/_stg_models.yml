@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: stg_tarifas_contrato
+    description: "Tarifas com vigência, limpas e tipadas. Uma linha por versão da tarifa."
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - tarifa_key
+              - data_inicio
+    columns:
+      - name: tarifa_key
+        description: "Chave substituta de empresa + banco + meio_pagamento."
+        data_tests:
+          - not_null
+
+  - name: stg_pagamentos
+    description: "Pagamentos limpos e tipados. Uma linha por pagamento."
+    columns:
+      - name: id_pagamento
+        data_tests:
+          - unique
+          - not_null
+      - name: tarifa_key
+        description: "Chave da tarifa aplicável ao pagamento."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_tarifas_contrato')
+                field: tarifa_key

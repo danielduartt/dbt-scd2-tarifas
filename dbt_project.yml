@@ -17,5 +17,5 @@ clean-targets:
 
 models:
   tarifas_scd2:
-    example:
+    staging:
       +materialized: view

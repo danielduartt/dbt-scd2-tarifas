@@ -201,3 +201,1042 @@ https://docs.getdbt.com/docs/configure-your-profile
 [0m10:57:49.588459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDFFD3D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EE0B78CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDD43BD10>]}
 [0m10:57:49.588459 [debug] [MainThread]: Flushing usage events
 [0m10:57:50.332364 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:20:04.485880 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E012823F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E030DAAB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E039735F0>]}
+
+
+============================== 11:20:04.498986 | 3c1cf778-2d03-4218-aff4-3caf18282b8e ==============================
+[0m11:20:04.498986 [info ] [MainThread]: Running with dbt=1.12.8
+[0m11:20:04.500046 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt deps', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas\\logs'}
+[0m11:20:04.698554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3c1cf778-2d03-4218-aff4-3caf18282b8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E05B08F20>]}
+[0m11:20:05.058784 [debug] [MainThread]: Set downloads directory='C:\Users\D80265922\AppData\Local\Temp\dbt-downloads-0g1de31a'
+[0m11:20:05.058784 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m11:20:05.528330 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m11:20:05.530404 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m11:20:05.863552 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m11:20:05.876699 [info ] [MainThread]: Updating lock file in file path: C:\Projetos\Codes\ufma\dbt-scd2-tarifas/package-lock.yml
+[0m11:20:05.991521 [debug] [MainThread]: Set downloads directory='C:\Users\D80265922\AppData\Local\Temp\dbt-downloads-qytecr31'
+[0m11:20:05.993516 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m11:20:07.632114 [info ] [MainThread]: Installed from version 1.4.2
+[0m11:20:07.633120 [info ] [MainThread]: Up to date!
+[0m11:20:07.634126 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '3c1cf778-2d03-4218-aff4-3caf18282b8e', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E05D29EE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E05B0A630>]}
+[0m11:20:07.637451 [debug] [MainThread]: Command `dbt deps` succeeded at 11:20:07.636117 after 3.50 seconds
+[0m11:20:07.638462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E03686CF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E03EE8BC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E0599D010>]}
+[0m11:20:07.639484 [debug] [MainThread]: Flushing usage events
+[0m11:20:08.560875 [debug] [MainThread]: An error was encountered while trying to flush usage events
+==================== 2026-12-29T14:31:01.384688Z | 01a2c236-3201-7073-b8de-0d982740f754 ====================
+14:31:21.696981 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [20.3s]
+[0m11:32:22.261420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB62F84D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB5FAEABD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB60D40F20>]}
+
+
+============================== 11:32:22.287180 | c987196b-765b-4dc0-8254-8ef58d2a60ab ==============================
+[0m11:32:22.287180 [info ] [MainThread]: Running with dbt=1.12.8
+[0m11:32:22.287180 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas', 'invocation_command': 'dbt build', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas\\logs'}
+[0m11:32:23.027064 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB64C2CD70>]}
+[0m11:32:23.134350 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB64CD1D90>]}
+[0m11:32:23.153046 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m11:32:23.949398 [debug] [MainThread]: checksum: d27db484521cb4e5e55fadcf71d7b8f635b7ccc6ad681a8cbb7ae68b1373577c, vars: {}, profile: tarifas_scd2, target: dev, version: 1.12.8
+[0m11:32:23.949398 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:32:23.949398 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB651020C0>]}
+[0m11:32:27.286375 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB6597EE10>]}
+[0m11:32:27.551240 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\manifest.json
+[0m11:32:27.584260 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\semantic_manifest.json
+[0m11:32:27.734266 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\osi_document.json
+[0m11:32:28.397549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB6585C950>]}
+[0m11:32:28.397549 [info ] [MainThread]: Found 2 models, 16 data tests, 3 sources, 646 macros
+[0m11:32:28.397549 [info ] [MainThread]: 
+[0m11:32:28.397549 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m11:32:28.397549 [info ] [MainThread]: 
+[0m11:32:28.406927 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m11:32:28.412807 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_tarifas'
+[0m11:32:28.691009 [debug] [ThreadPool]: Using duckdb connection "list_tarifas"
+[0m11:32:28.691009 [debug] [ThreadPool]: On list_tarifas: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "connection_name": "list_tarifas"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"tarifas"'
+    
+  
+  
+[0m11:32:28.695283 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:32:29.001076 [debug] [ThreadPool]: SQL status: OK in 0.313 seconds
+[0m11:32:29.001076 [debug] [ThreadPool]: On list_tarifas: Close
+[0m11:32:29.013235 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_tarifas, now create_tarifas_main)
+[0m11:32:29.013235 [debug] [ThreadPool]: Creating schema "database: "tarifas"
+schema: "main"
+"
+[0m11:32:29.016846 [debug] [ThreadPool]: Using duckdb connection "create_tarifas_main"
+[0m11:32:29.016846 [debug] [ThreadPool]: On create_tarifas_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "connection_name": "create_tarifas_main"} */
+select database_name, type from duckdb_databases()
+[0m11:32:29.016846 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:32:29.016846 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m11:32:29.036704 [debug] [ThreadPool]: Using duckdb connection "create_tarifas_main"
+[0m11:32:29.036704 [debug] [ThreadPool]: On create_tarifas_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "connection_name": "create_tarifas_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='tarifas'
+        and type != 'duckdb'
+    
+  
+[0m11:32:29.036704 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m11:32:29.044282 [debug] [ThreadPool]: Using duckdb connection "create_tarifas_main"
+[0m11:32:29.044282 [debug] [ThreadPool]: On create_tarifas_main: BEGIN
+[0m11:32:29.044282 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m11:32:29.044282 [debug] [ThreadPool]: Using duckdb connection "create_tarifas_main"
+[0m11:32:29.044282 [debug] [ThreadPool]: On create_tarifas_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "connection_name": "create_tarifas_main"} */
+
+    
+    
+        create schema if not exists "tarifas"."main"
+    
+[0m11:32:29.049620 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m11:32:29.049620 [debug] [ThreadPool]: On create_tarifas_main: COMMIT
+[0m11:32:29.049620 [debug] [ThreadPool]: Using duckdb connection "create_tarifas_main"
+[0m11:32:29.049620 [debug] [ThreadPool]: On create_tarifas_main: COMMIT
+[0m11:32:29.049620 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m11:32:29.049620 [debug] [ThreadPool]: On create_tarifas_main: Close
+[0m11:32:29.058012 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_tarifas_main'
+[0m11:32:29.064878 [debug] [ThreadPool]: Using duckdb connection "list_tarifas_main"
+[0m11:32:29.064878 [debug] [ThreadPool]: On list_tarifas_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "connection_name": "list_tarifas_main"} */
+select
+      'tarifas' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'tarifas'
+  
+[0m11:32:29.064878 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:32:29.088212 [debug] [ThreadPool]: SQL status: OK in 0.023 seconds
+[0m11:32:29.098541 [debug] [ThreadPool]: On list_tarifas_main: Close
+[0m11:32:29.100573 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB6597D3D0>]}
+[0m11:32:29.100573 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:32:29.101696 [debug] [MainThread]: On master: BEGIN
+[0m11:32:29.101696 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:32:29.102210 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:32:29.102210 [debug] [MainThread]: On master: COMMIT
+[0m11:32:29.102210 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:32:29.102210 [debug] [MainThread]: On master: COMMIT
+[0m11:32:29.102210 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:32:29.102210 [debug] [MainThread]: On master: Close
+[0m11:32:29.128486 [debug] [Thread-1 (]: Began running node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc
+[0m11:32:29.128486 [debug] [Thread-2 (]: Began running node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe
+[0m11:32:29.128486 [info ] [Thread-1 (]: 1 of 18 START test dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0  [RUN]
+[0m11:32:29.128486 [debug] [Thread-3 (]: Began running node test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe
+[0m11:32:29.128486 [debug] [Thread-4 (]: Began running node test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417
+[0m11:32:29.128486 [info ] [Thread-2 (]: 2 of 18 START test dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0  [RUN]
+[0m11:32:29.128486 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc'
+[0m11:32:29.128486 [debug] [Thread-2 (]: Acquiring new duckdb connection 'test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe'
+[0m11:32:29.128486 [info ] [Thread-3 (]: 3 of 18 START test dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio  [RUN]
+[0m11:32:29.128486 [debug] [Thread-1 (]: Began compiling node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc
+[0m11:32:29.128486 [info ] [Thread-4 (]: 4 of 18 START test source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico  [RUN]
+[0m11:32:29.142160 [debug] [Thread-2 (]: Began compiling node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe
+[0m11:32:29.142632 [debug] [Thread-3 (]: Acquiring new duckdb connection 'test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe'
+[0m11:32:29.159580 [debug] [Thread-1 (]: Writing injected SQL for node "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc"
+[0m11:32:29.168684 [debug] [Thread-4 (]: Acquiring new duckdb connection 'test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417'
+[0m11:32:29.178653 [debug] [Thread-2 (]: Writing injected SQL for node "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe"
+[0m11:32:29.178653 [debug] [Thread-3 (]: Began compiling node test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe
+[0m11:32:29.180659 [debug] [Thread-4 (]: Began compiling node test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417
+[0m11:32:29.188106 [debug] [Thread-3 (]: Writing injected SQL for node "test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe"
+[0m11:32:29.196611 [debug] [Thread-4 (]: Writing injected SQL for node "test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417"
+[0m11:32:29.211878 [debug] [Thread-2 (]: Began executing node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe
+[0m11:32:29.216993 [debug] [Thread-1 (]: Began executing node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc
+[0m11:32:29.232411 [debug] [Thread-4 (]: Began executing node test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417
+[0m11:32:29.237218 [debug] [Thread-1 (]: Writing runtime sql for node "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc"
+[0m11:32:29.237218 [debug] [Thread-2 (]: Writing runtime sql for node "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe"
+[0m11:32:29.237218 [debug] [Thread-4 (]: Writing runtime sql for node "test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417"
+[0m11:32:29.237218 [debug] [Thread-3 (]: Began executing node test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe
+[0m11:32:29.248400 [debug] [Thread-3 (]: Writing runtime sql for node "test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe"
+[0m11:32:29.258921 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe"
+[0m11:32:29.258921 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe: BEGIN
+[0m11:32:29.258921 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m11:32:29.262086 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m11:32:29.264137 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe"
+[0m11:32:29.264137 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+with meet_condition as(
+  select *
+  from 'data/tarifas_contrato.parquet'
+),
+
+validation_errors as (
+  select *
+  from meet_condition
+  where
+    -- never true, defaults to an empty result set. Exists to ensure any combo of the `or` clauses below succeeds
+    1 = 2
+    -- records with a value >= min_value are permitted. The `not` flips this to find records that don't meet the rule.
+    or not valor_tarifa >= 0
+)
+
+select *
+from validation_errors
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.268170 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417"
+[0m11:32:29.268170 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc"
+[0m11:32:29.270183 [debug] [Thread-4 (]: On test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417: BEGIN
+[0m11:32:29.270183 [debug] [Thread-1 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc: BEGIN
+[0m11:32:29.272198 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m11:32:29.272198 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe"
+[0m11:32:29.272198 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:32:29.272198 [debug] [Thread-3 (]: On test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe: BEGIN
+[0m11:32:29.275239 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m11:32:29.275239 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m11:32:29.275239 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m11:32:29.277261 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc"
+[0m11:32:29.277261 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417"
+[0m11:32:29.277261 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m11:32:29.277261 [debug] [Thread-1 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+with meet_condition as(
+  select *
+  from 'data/pagamentos.parquet'
+),
+
+validation_errors as (
+  select *
+  from meet_condition
+  where
+    -- never true, defaults to an empty result set. Exists to ensure any combo of the `or` clauses below succeeds
+    1 = 2
+    -- records with a value >= min_value are permitted. The `not` flips this to find records that don't meet the rule.
+    or not valor_pago > 0
+)
+
+select *
+from validation_errors
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.279274 [debug] [Thread-4 (]: On test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        meio_pagamento as value_field,
+        count(*) as n_records
+
+    from 'data/tarifas_contrato.parquet'
+    group by meio_pagamento
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'pix','boleto','debito_automatico'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.279274 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe"
+[0m11:32:29.279274 [debug] [Thread-3 (]: On test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+
+
+
+
+with validation_errors as (
+
+    select
+        empresa, banco, meio_pagamento, data_inicio
+    from 'data/tarifas_contrato.parquet'
+    group by empresa, banco, meio_pagamento, data_inicio
+    having count(*) > 1
+
+)
+
+select *
+from validation_errors
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.297388 [debug] [Thread-2 (]: SQL status: OK in 0.033 seconds
+[0m11:32:29.313474 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe: ROLLBACK
+[0m11:32:29.317133 [debug] [Thread-3 (]: SQL status: OK in 0.035 seconds
+[0m11:32:29.317133 [debug] [Thread-4 (]: SQL status: OK in 0.038 seconds
+[0m11:32:29.317133 [debug] [Thread-1 (]: SQL status: OK in 0.039 seconds
+[0m11:32:29.317133 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe: Close
+[0m11:32:29.317133 [debug] [Thread-3 (]: On test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe: ROLLBACK
+[0m11:32:29.317133 [info ] [Thread-2 (]: 2 of 18 PASS dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0  [[32mPASS[0m in 0.19s]
+[0m11:32:29.336455 [debug] [Thread-4 (]: On test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417: ROLLBACK
+[0m11:32:29.338801 [debug] [Thread-2 (]: Finished running node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe
+[0m11:32:29.339447 [debug] [Thread-3 (]: On test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe: Close
+[0m11:32:29.339831 [debug] [Thread-2 (]: Began running node test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d
+[0m11:32:29.346526 [debug] [Thread-1 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc: ROLLBACK
+[0m11:32:29.350798 [debug] [Thread-4 (]: On test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417: Close
+[0m11:32:29.348532 [info ] [Thread-3 (]: 3 of 18 PASS dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio  [[32mPASS[0m in 0.21s]
+[0m11:32:29.348532 [info ] [Thread-2 (]: 5 of 18 START test source_not_null_raw_pagamentos_id_pagamento ................. [RUN]
+[0m11:32:29.353664 [debug] [Thread-3 (]: Finished running node test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe
+[0m11:32:29.357890 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.dbt_utils_source_accepted_range_raw_tarifas_contrato_valor_tarifa__True__0.d271385cbe, now test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d)
+[0m11:32:29.351985 [info ] [Thread-4 (]: 4 of 18 PASS source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico  [[32mPASS[0m in 0.18s]
+[0m11:32:29.359014 [debug] [Thread-1 (]: On test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc: Close
+[0m11:32:29.359863 [debug] [Thread-3 (]: Began running node test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42
+[0m11:32:29.361927 [debug] [Thread-2 (]: Began compiling node test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d
+[0m11:32:29.362930 [debug] [Thread-4 (]: Finished running node test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417
+[0m11:32:29.363982 [info ] [Thread-1 (]: 1 of 18 PASS dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0  [[32mPASS[0m in 0.24s]
+[0m11:32:29.377777 [debug] [Thread-2 (]: Writing injected SQL for node "test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d"
+[0m11:32:29.377777 [debug] [Thread-4 (]: Began running node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7
+[0m11:32:29.364931 [info ] [Thread-3 (]: 6 of 18 START test source_not_null_raw_tarifas_atual_id_tarifa ................. [RUN]
+[0m11:32:29.377777 [debug] [Thread-1 (]: Finished running node test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc
+[0m11:32:29.383838 [info ] [Thread-4 (]: 7 of 18 START test source_not_null_raw_tarifas_contrato_data_inicio ............ [RUN]
+[0m11:32:29.385649 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.dbt_utils_source_unique_combination_of_columns_raw_tarifas_contrato_empresa__banco__meio_pagamento__data_inicio.fb64ddd4fe, now test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42)
+[0m11:32:29.386196 [debug] [Thread-1 (]: Began running node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8
+[0m11:32:29.387561 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_accepted_values_raw_tarifas_contrato_meio_pagamento__pix__boleto__debito_automatico.41b126b417, now test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7)
+[0m11:32:29.389068 [debug] [Thread-3 (]: Began compiling node test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42
+[0m11:32:29.389068 [debug] [Thread-2 (]: Began executing node test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d
+[0m11:32:29.389068 [debug] [Thread-4 (]: Began compiling node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7
+[0m11:32:29.389068 [info ] [Thread-1 (]: 8 of 18 START test source_not_null_raw_tarifas_contrato_valor_tarifa ........... [RUN]
+[0m11:32:29.402141 [debug] [Thread-3 (]: Writing injected SQL for node "test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42"
+[0m11:32:29.404364 [debug] [Thread-2 (]: Writing runtime sql for node "test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d"
+[0m11:32:29.415889 [debug] [Thread-4 (]: Writing injected SQL for node "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7"
+[0m11:32:29.415889 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.dbt_utils_source_accepted_range_raw_pagamentos_valor_pago__False__0.3ba20bfcfc, now test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8)
+[0m11:32:29.417236 [debug] [Thread-1 (]: Began compiling node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8
+[0m11:32:29.427420 [debug] [Thread-1 (]: Writing injected SQL for node "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8"
+[0m11:32:29.429421 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d"
+[0m11:32:29.430496 [debug] [Thread-3 (]: Began executing node test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42
+[0m11:32:29.430496 [debug] [Thread-4 (]: Began executing node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7
+[0m11:32:29.431420 [debug] [Thread-2 (]: On test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d: BEGIN
+[0m11:32:29.434731 [debug] [Thread-3 (]: Writing runtime sql for node "test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42"
+[0m11:32:29.437398 [debug] [Thread-4 (]: Writing runtime sql for node "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7"
+[0m11:32:29.437398 [debug] [Thread-1 (]: Began executing node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8
+[0m11:32:29.437398 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:32:29.437398 [debug] [Thread-1 (]: Writing runtime sql for node "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8"
+[0m11:32:29.445316 [debug] [Thread-2 (]: SQL status: OK in 0.006 seconds
+[0m11:32:29.445316 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42"
+[0m11:32:29.445316 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7"
+[0m11:32:29.448930 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d"
+[0m11:32:29.448930 [debug] [Thread-3 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42: BEGIN
+[0m11:32:29.448930 [debug] [Thread-4 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7: BEGIN
+[0m11:32:29.450410 [debug] [Thread-2 (]: On test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select id_pagamento
+from 'data/pagamentos.parquet'
+where id_pagamento is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.451425 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8"
+[0m11:32:29.452421 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m11:32:29.453247 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:32:29.454666 [debug] [Thread-1 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8: BEGIN
+[0m11:32:29.454666 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:32:29.457451 [debug] [Thread-3 (]: SQL status: OK in 0.005 seconds
+[0m11:32:29.457451 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m11:32:29.459460 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42"
+[0m11:32:29.459460 [debug] [Thread-2 (]: SQL status: OK in 0.006 seconds
+[0m11:32:29.459460 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7"
+[0m11:32:29.459460 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m11:32:29.459460 [debug] [Thread-3 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select id_tarifa
+from 'data/tarifas_atual.parquet'
+where id_tarifa is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.463779 [debug] [Thread-4 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select data_inicio
+from 'data/tarifas_contrato.parquet'
+where data_inicio is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.463779 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8"
+[0m11:32:29.470232 [debug] [Thread-2 (]: On test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d: ROLLBACK
+[0m11:32:29.472248 [debug] [Thread-1 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select valor_tarifa
+from 'data/tarifas_contrato.parquet'
+where valor_tarifa is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.474264 [debug] [Thread-2 (]: On test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d: Close
+[0m11:32:29.475775 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m11:32:29.475775 [info ] [Thread-2 (]: 5 of 18 PASS source_not_null_raw_pagamentos_id_pagamento ....................... [[32mPASS[0m in 0.12s]
+[0m11:32:29.475775 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m11:32:29.477812 [debug] [Thread-2 (]: Finished running node test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d
+[0m11:32:29.490711 [debug] [Thread-2 (]: Began running node test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e
+[0m11:32:29.491731 [debug] [Thread-4 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7: ROLLBACK
+[0m11:32:29.491731 [info ] [Thread-2 (]: 9 of 18 START test source_unique_raw_pagamentos_id_pagamento ................... [RUN]
+[0m11:32:29.500315 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_not_null_raw_pagamentos_id_pagamento.6ef8d15d5d, now test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e)
+[0m11:32:29.504333 [debug] [Thread-1 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8: ROLLBACK
+[0m11:32:29.504333 [debug] [Thread-4 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7: Close
+[0m11:32:29.505333 [debug] [Thread-3 (]: SQL status: OK in 0.033 seconds
+[0m11:32:29.505333 [debug] [Thread-2 (]: Began compiling node test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e
+[0m11:32:29.506330 [info ] [Thread-4 (]: 7 of 18 PASS source_not_null_raw_tarifas_contrato_data_inicio .................. [[32mPASS[0m in 0.12s]
+[0m11:32:29.507331 [debug] [Thread-1 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8: Close
+[0m11:32:29.527887 [debug] [Thread-2 (]: Writing injected SQL for node "test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e"
+[0m11:32:29.527887 [debug] [Thread-4 (]: Finished running node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7
+[0m11:32:29.538975 [debug] [Thread-3 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42: ROLLBACK
+[0m11:32:29.540495 [info ] [Thread-1 (]: 8 of 18 PASS source_not_null_raw_tarifas_contrato_valor_tarifa ................. [[32mPASS[0m in 0.12s]
+[0m11:32:29.541919 [debug] [Thread-4 (]: Began running node test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762
+[0m11:32:29.544338 [debug] [Thread-1 (]: Finished running node test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8
+[0m11:32:29.544969 [debug] [Thread-2 (]: Began executing node test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e
+[0m11:32:29.546981 [debug] [Thread-3 (]: On test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42: Close
+[0m11:32:29.546981 [info ] [Thread-4 (]: 10 of 18 START test source_unique_raw_tarifas_atual_id_tarifa .................. [RUN]
+[0m11:32:29.553511 [debug] [Thread-2 (]: Writing runtime sql for node "test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e"
+[0m11:32:29.554504 [debug] [Thread-1 (]: Began running node model.tarifas_scd2.stg_tarifas_contrato
+[0m11:32:29.556508 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_not_null_raw_tarifas_contrato_data_inicio.f55026ddd7, now test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762)
+[0m11:32:29.555505 [info ] [Thread-3 (]: 6 of 18 PASS source_not_null_raw_tarifas_atual_id_tarifa ....................... [[32mPASS[0m in 0.17s]
+[0m11:32:29.558506 [debug] [Thread-4 (]: Began compiling node test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762
+[0m11:32:29.557504 [info ] [Thread-1 (]: 11 of 18 START sql view model main.stg_tarifas_contrato ........................ [RUN]
+[0m11:32:29.560029 [debug] [Thread-3 (]: Finished running node test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42
+[0m11:32:29.572609 [debug] [Thread-4 (]: Writing injected SQL for node "test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762"
+[0m11:32:29.573616 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_not_null_raw_tarifas_contrato_valor_tarifa.02067a0cf8, now model.tarifas_scd2.stg_tarifas_contrato)
+[0m11:32:29.575045 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e"
+[0m11:32:29.576588 [debug] [Thread-1 (]: Began compiling node model.tarifas_scd2.stg_tarifas_contrato
+[0m11:32:29.578062 [debug] [Thread-2 (]: On test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e: BEGIN
+[0m11:32:29.579137 [debug] [Thread-1 (]: Writing injected SQL for node "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.583748 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:32:29.585384 [debug] [Thread-4 (]: Began executing node test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762
+[0m11:32:29.590530 [debug] [Thread-4 (]: Writing runtime sql for node "test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762"
+[0m11:32:29.592376 [debug] [Thread-2 (]: SQL status: OK in 0.008 seconds
+[0m11:32:29.593036 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e"
+[0m11:32:29.593036 [debug] [Thread-1 (]: Began executing node model.tarifas_scd2.stg_tarifas_contrato
+[0m11:32:29.593036 [debug] [Thread-2 (]: On test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    id_pagamento as unique_field,
+    count(*) as n_records
+
+from 'data/pagamentos.parquet'
+where id_pagamento is not null
+group by id_pagamento
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.593036 [debug] [Thread-1 (]: Using duckdb connection "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.597589 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_tarifas_contrato"} */
+
+            select database_name, schema_name, table_name, constraint_type, referenced_table
+            from duckdb_constraints()
+            where constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+            
+[0m11:32:29.597589 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762"
+[0m11:32:29.597589 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:32:29.597589 [debug] [Thread-4 (]: On test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762: BEGIN
+[0m11:32:29.597589 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:32:29.600911 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m11:32:29.600911 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762"
+[0m11:32:29.603049 [debug] [Thread-4 (]: On test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    id_tarifa as unique_field,
+    count(*) as n_records
+
+from 'data/tarifas_atual.parquet'
+where id_tarifa is not null
+group by id_tarifa
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.607119 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m11:32:29.617195 [debug] [Thread-4 (]: On test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762: ROLLBACK
+[0m11:32:29.617195 [debug] [Thread-2 (]: SQL status: OK in 0.021 seconds
+[0m11:32:29.626431 [debug] [Thread-2 (]: On test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e: ROLLBACK
+[0m11:32:29.626431 [debug] [Thread-4 (]: On test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762: Close
+[0m11:32:29.627446 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m11:32:29.628428 [info ] [Thread-4 (]: 10 of 18 PASS source_unique_raw_tarifas_atual_id_tarifa ........................ [[32mPASS[0m in 0.07s]
+[0m11:32:29.650423 [debug] [Thread-4 (]: Finished running node test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762
+[0m11:32:29.665215 [debug] [Thread-2 (]: On test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e: Close
+[0m11:32:29.674769 [info ] [Thread-2 (]: 9 of 18 PASS source_unique_raw_pagamentos_id_pagamento ......................... [[32mPASS[0m in 0.18s]
+[0m11:32:29.694536 [debug] [Thread-1 (]: Writing runtime sql for node "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.696551 [debug] [Thread-2 (]: Finished running node test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e
+[0m11:32:29.696551 [debug] [Thread-3 (]: Began running node model.tarifas_scd2.stg_pagamentos
+[0m11:32:29.698570 [info ] [Thread-3 (]: 12 of 18 START sql view model main.stg_pagamentos .............................. [RUN]
+[0m11:32:29.700274 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_not_null_raw_tarifas_atual_id_tarifa.69a6dbfa42, now model.tarifas_scd2.stg_pagamentos)
+[0m11:32:29.700274 [debug] [Thread-1 (]: Using duckdb connection "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.701469 [debug] [Thread-3 (]: Began compiling node model.tarifas_scd2.stg_pagamentos
+[0m11:32:29.701469 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: BEGIN
+[0m11:32:29.706473 [debug] [Thread-3 (]: Writing injected SQL for node "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.708738 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m11:32:29.708738 [debug] [Thread-1 (]: Using duckdb connection "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.710682 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_tarifas_contrato"} */
+
+  
+  create view "tarifas"."main"."stg_tarifas_contrato__dbt_tmp" as (
+    with origem as (
+    select * from 'data/tarifas_contrato.parquet'
+),
+tratado as (
+    select
+        trim(empresa)                        as empresa,
+        trim(banco)                          as banco,
+        lower(trim(meio_pagamento))          as meio_pagamento,
+        cast(valor_tarifa as decimal(10, 2)) as valor_tarifa,
+        cast(data_inicio as date)            as data_inicio
+    from origem
+),
+final as (
+    select
+        md5(cast(coalesce(cast(empresa as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(banco as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(meio_pagamento as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT))
+            as tarifa_key,
+        *
+    from tratado
+)
+select * from final
+  );
+
+[0m11:32:29.711696 [debug] [Thread-3 (]: Began executing node model.tarifas_scd2.stg_pagamentos
+[0m11:32:29.714864 [debug] [Thread-3 (]: Writing runtime sql for node "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.717230 [debug] [Thread-3 (]: Using duckdb connection "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.718242 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: BEGIN
+[0m11:32:29.719258 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m11:32:29.720257 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m11:32:29.721256 [debug] [Thread-3 (]: Using duckdb connection "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.722256 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_pagamentos"} */
+
+  
+  create view "tarifas"."main"."stg_pagamentos__dbt_tmp" as (
+    with origem as (
+    select * from 'data/pagamentos.parquet'
+),
+tratado as (
+    select
+        cast(id_pagamento as bigint)         as id_pagamento,
+        trim(empresa)                        as empresa,
+        trim(banco)                          as banco,
+        lower(trim(meio_pagamento))          as meio_pagamento,
+        cast(data_pagamento as date)         as data_pagamento,
+        cast(valor_pago as decimal(10, 2))   as valor_pago
+    from origem
+),
+final as (
+    select
+        md5(cast(coalesce(cast(empresa as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(banco as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(meio_pagamento as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT))
+            as tarifa_key,
+        *
+    from tratado
+)
+select * from final
+  );
+
+[0m11:32:29.724858 [debug] [Thread-1 (]: SQL status: OK in 0.015 seconds
+[0m11:32:29.735186 [debug] [Thread-1 (]: Using duckdb connection "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.735186 [debug] [Thread-3 (]: SQL status: OK in 0.016 seconds
+[0m11:32:29.735186 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_tarifas_contrato"} */
+alter view "tarifas"."main"."stg_tarifas_contrato__dbt_tmp" rename to "stg_tarifas_contrato"
+[0m11:32:29.735186 [debug] [Thread-3 (]: Using duckdb connection "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.735186 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_pagamentos"} */
+alter view "tarifas"."main"."stg_pagamentos__dbt_tmp" rename to "stg_pagamentos"
+[0m11:32:29.754727 [debug] [Thread-3 (]: SQL status: OK in 0.009 seconds
+[0m11:32:29.755728 [debug] [Thread-1 (]: SQL status: OK in 0.010 seconds
+[0m11:32:29.773456 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: COMMIT
+[0m11:32:29.776536 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: COMMIT
+[0m11:32:29.776536 [debug] [Thread-3 (]: Using duckdb connection "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.777596 [debug] [Thread-1 (]: Using duckdb connection "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.777596 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: COMMIT
+[0m11:32:29.778594 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: COMMIT
+[0m11:32:29.820913 [debug] [Thread-1 (]: SQL status: OK in 0.041 seconds
+[0m11:32:29.824917 [debug] [Thread-1 (]: Using duckdb connection "model.tarifas_scd2.stg_tarifas_contrato"
+[0m11:32:29.824917 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_tarifas_contrato"} */
+
+      drop view if exists "tarifas"."main"."stg_tarifas_contrato__dbt_backup" cascade
+    
+[0m11:32:29.824917 [debug] [Thread-3 (]: SQL status: OK in 0.053 seconds
+[0m11:32:29.834816 [debug] [Thread-3 (]: Using duckdb connection "model.tarifas_scd2.stg_pagamentos"
+[0m11:32:29.835806 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "model.tarifas_scd2.stg_pagamentos"} */
+
+      drop view if exists "tarifas"."main"."stg_pagamentos__dbt_backup" cascade
+    
+[0m11:32:29.836799 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m11:32:29.839184 [debug] [Thread-1 (]: On model.tarifas_scd2.stg_tarifas_contrato: Close
+[0m11:32:29.839184 [debug] [Thread-3 (]: SQL status: OK in 0.007 seconds
+[0m11:32:29.850375 [debug] [Thread-3 (]: On model.tarifas_scd2.stg_pagamentos: Close
+[0m11:32:29.884136 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB66E78200>]}
+[0m11:32:29.884136 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c987196b-765b-4dc0-8254-8ef58d2a60ab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB66E7A930>]}
+[0m11:32:29.884136 [info ] [Thread-1 (]: 11 of 18 OK created sql view model main.stg_tarifas_contrato ................... [[32mOK[0m in 0.27s]
+[0m11:32:29.884136 [info ] [Thread-3 (]: 12 of 18 OK created sql view model main.stg_pagamentos ......................... [[32mOK[0m in 0.15s]
+[0m11:32:29.884136 [debug] [Thread-1 (]: Finished running node model.tarifas_scd2.stg_tarifas_contrato
+[0m11:32:29.884136 [debug] [Thread-3 (]: Finished running node model.tarifas_scd2.stg_pagamentos
+[0m11:32:29.900214 [debug] [Thread-2 (]: Began running node test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d
+[0m11:32:29.901115 [debug] [Thread-4 (]: Began running node test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96
+[0m11:32:29.903137 [debug] [Thread-1 (]: Began running node test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125
+[0m11:32:29.903137 [debug] [Thread-3 (]: Began running node test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013
+[0m11:32:29.901115 [info ] [Thread-2 (]: 13 of 18 START test dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio  [RUN]
+[0m11:32:29.903137 [info ] [Thread-4 (]: 14 of 18 START test not_null_stg_tarifas_contrato_tarifa_key ................... [RUN]
+[0m11:32:29.905897 [info ] [Thread-1 (]: 15 of 18 START test not_null_stg_pagamentos_id_pagamento ....................... [RUN]
+[0m11:32:29.906967 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_unique_raw_pagamentos_id_pagamento.858289da4e, now test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d)
+[0m11:32:29.908444 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.source_unique_raw_tarifas_atual_id_tarifa.be96d6d762, now test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96)
+[0m11:32:29.905897 [info ] [Thread-3 (]: 16 of 18 START test not_null_stg_pagamentos_tarifa_key ......................... [RUN]
+[0m11:32:29.909138 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tarifas_scd2.stg_tarifas_contrato, now test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125)
+[0m11:32:29.910231 [debug] [Thread-2 (]: Began compiling node test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d
+[0m11:32:29.912230 [debug] [Thread-4 (]: Began compiling node test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96
+[0m11:32:29.912230 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.tarifas_scd2.stg_pagamentos, now test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013)
+[0m11:32:29.914759 [debug] [Thread-1 (]: Began compiling node test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125
+[0m11:32:29.925689 [debug] [Thread-2 (]: Writing injected SQL for node "test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d"
+[0m11:32:29.934809 [debug] [Thread-4 (]: Writing injected SQL for node "test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96"
+[0m11:32:29.934809 [debug] [Thread-3 (]: Began compiling node test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013
+[0m11:32:29.934809 [debug] [Thread-1 (]: Writing injected SQL for node "test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125"
+[0m11:32:29.952748 [debug] [Thread-3 (]: Writing injected SQL for node "test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013"
+[0m11:32:29.952748 [debug] [Thread-2 (]: Began executing node test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d
+[0m11:32:29.952748 [debug] [Thread-4 (]: Began executing node test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96
+[0m11:32:29.963920 [debug] [Thread-2 (]: Writing runtime sql for node "test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d"
+[0m11:32:29.967060 [debug] [Thread-4 (]: Writing runtime sql for node "test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96"
+[0m11:32:29.967452 [debug] [Thread-3 (]: Began executing node test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013
+[0m11:32:29.969749 [debug] [Thread-3 (]: Writing runtime sql for node "test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013"
+[0m11:32:29.969749 [debug] [Thread-1 (]: Began executing node test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125
+[0m11:32:29.969749 [debug] [Thread-1 (]: Writing runtime sql for node "test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125"
+[0m11:32:29.976292 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d"
+[0m11:32:29.977316 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d: BEGIN
+[0m11:32:29.977316 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:32:29.977316 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125"
+[0m11:32:29.977316 [debug] [Thread-1 (]: On test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125: BEGIN
+[0m11:32:29.981189 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96"
+[0m11:32:29.982931 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:32:29.983551 [debug] [Thread-2 (]: SQL status: OK in 0.005 seconds
+[0m11:32:29.984847 [debug] [Thread-4 (]: On test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96: BEGIN
+[0m11:32:29.985799 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013"
+[0m11:32:29.986822 [debug] [Thread-2 (]: Using duckdb connection "test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d"
+[0m11:32:29.987777 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:32:29.988834 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m11:32:29.989827 [debug] [Thread-3 (]: On test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013: BEGIN
+[0m11:32:29.989827 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+
+
+
+
+with validation_errors as (
+
+    select
+        tarifa_key, data_inicio
+    from "tarifas"."main"."stg_tarifas_contrato"
+    group by tarifa_key, data_inicio
+    having count(*) > 1
+
+)
+
+select *
+from validation_errors
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.990826 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125"
+[0m11:32:29.990826 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m11:32:29.991834 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m11:32:29.991834 [debug] [Thread-1 (]: On test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select id_pagamento
+from "tarifas"."main"."stg_pagamentos"
+where id_pagamento is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.993407 [debug] [Thread-4 (]: Using duckdb connection "test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96"
+[0m11:32:29.993407 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m11:32:29.994423 [debug] [Thread-4 (]: On test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select tarifa_key
+from "tarifas"."main"."stg_tarifas_contrato"
+where tarifa_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.995421 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013"
+[0m11:32:29.995421 [debug] [Thread-3 (]: On test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select tarifa_key
+from "tarifas"."main"."stg_pagamentos"
+where tarifa_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:29.998435 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m11:32:30.005525 [debug] [Thread-1 (]: On test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125: ROLLBACK
+[0m11:32:30.006573 [debug] [Thread-1 (]: On test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125: Close
+[0m11:32:30.006573 [info ] [Thread-1 (]: 15 of 18 PASS not_null_stg_pagamentos_id_pagamento ............................. [[32mPASS[0m in 0.10s]
+[0m11:32:30.007547 [debug] [Thread-1 (]: Finished running node test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125
+[0m11:32:30.008581 [debug] [Thread-1 (]: Began running node test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912
+[0m11:32:30.009558 [info ] [Thread-1 (]: 17 of 18 START test relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_  [RUN]
+[0m11:32:30.009558 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.not_null_stg_pagamentos_id_pagamento.66f0fd9125, now test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912)
+[0m11:32:30.010538 [debug] [Thread-1 (]: Began compiling node test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912
+[0m11:32:30.023740 [debug] [Thread-3 (]: SQL status: OK in 0.027 seconds
+[0m11:32:30.024556 [debug] [Thread-2 (]: SQL status: OK in 0.032 seconds
+[0m11:32:30.024556 [debug] [Thread-4 (]: SQL status: OK in 0.029 seconds
+[0m11:32:30.024556 [debug] [Thread-1 (]: Writing injected SQL for node "test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912"
+[0m11:32:30.041046 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d: ROLLBACK
+[0m11:32:30.041046 [debug] [Thread-3 (]: On test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013: ROLLBACK
+[0m11:32:30.054938 [debug] [Thread-4 (]: On test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96: ROLLBACK
+[0m11:32:30.055988 [debug] [Thread-2 (]: On test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d: Close
+[0m11:32:30.056993 [debug] [Thread-3 (]: On test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013: Close
+[0m11:32:30.057986 [debug] [Thread-1 (]: Began executing node test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912
+[0m11:32:30.059000 [debug] [Thread-4 (]: On test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96: Close
+[0m11:32:30.059000 [info ] [Thread-3 (]: 16 of 18 PASS not_null_stg_pagamentos_tarifa_key ............................... [[32mPASS[0m in 0.15s]
+[0m11:32:30.062569 [debug] [Thread-1 (]: Writing runtime sql for node "test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912"
+[0m11:32:30.059995 [info ] [Thread-2 (]: 13 of 18 PASS dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio  [[32mPASS[0m in 0.15s]
+[0m11:32:30.064627 [debug] [Thread-3 (]: Finished running node test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013
+[0m11:32:30.065564 [debug] [Thread-2 (]: Finished running node test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d
+[0m11:32:30.063568 [info ] [Thread-4 (]: 14 of 18 PASS not_null_stg_tarifas_contrato_tarifa_key ......................... [[32mPASS[0m in 0.16s]
+[0m11:32:30.067375 [debug] [Thread-3 (]: Began running node test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60
+[0m11:32:30.069116 [debug] [Thread-4 (]: Finished running node test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96
+[0m11:32:30.071213 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912"
+[0m11:32:30.070205 [info ] [Thread-3 (]: 18 of 18 START test unique_stg_pagamentos_id_pagamento ......................... [RUN]
+[0m11:32:30.073263 [debug] [Thread-1 (]: On test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912: BEGIN
+[0m11:32:30.074248 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.tarifas_scd2.not_null_stg_pagamentos_tarifa_key.807c2b4013, now test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60)
+[0m11:32:30.074248 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:32:30.074248 [debug] [Thread-3 (]: Began compiling node test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60
+[0m11:32:30.080677 [debug] [Thread-3 (]: Writing injected SQL for node "test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60"
+[0m11:32:30.081668 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m11:32:30.082629 [debug] [Thread-1 (]: Using duckdb connection "test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912"
+[0m11:32:30.082629 [debug] [Thread-1 (]: On test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select tarifa_key as from_field
+    from "tarifas"."main"."stg_pagamentos"
+    where tarifa_key is not null
+),
+
+parent as (
+    select tarifa_key as to_field
+    from "tarifas"."main"."stg_tarifas_contrato"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:30.083628 [debug] [Thread-3 (]: Began executing node test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60
+[0m11:32:30.087380 [debug] [Thread-3 (]: Writing runtime sql for node "test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60"
+[0m11:32:30.089341 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60"
+[0m11:32:30.090968 [debug] [Thread-3 (]: On test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60: BEGIN
+[0m11:32:30.091465 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m11:32:30.092521 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m11:32:30.094184 [debug] [Thread-3 (]: Using duckdb connection "test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60"
+[0m11:32:30.095420 [debug] [Thread-3 (]: On test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "tarifas_scd2", "target_name": "dev", "node_id": "test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    id_pagamento as unique_field,
+    count(*) as n_records
+
+from "tarifas"."main"."stg_pagamentos"
+where id_pagamento is not null
+group by id_pagamento
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:32:30.105642 [debug] [Thread-3 (]: SQL status: OK in 0.010 seconds
+[0m11:32:30.109134 [debug] [Thread-3 (]: On test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60: ROLLBACK
+[0m11:32:30.114212 [debug] [Thread-3 (]: On test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60: Close
+[0m11:32:30.114212 [info ] [Thread-3 (]: 18 of 18 PASS unique_stg_pagamentos_id_pagamento ............................... [[32mPASS[0m in 0.04s]
+[0m11:32:30.117200 [debug] [Thread-3 (]: Finished running node test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60
+[0m11:32:30.129180 [debug] [Thread-1 (]: SQL status: OK in 0.045 seconds
+[0m11:32:30.134736 [debug] [Thread-1 (]: On test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912: ROLLBACK
+[0m11:32:30.137076 [debug] [Thread-1 (]: On test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912: Close
+[0m11:32:30.139068 [info ] [Thread-1 (]: 17 of 18 PASS relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_  [[32mPASS[0m in 0.13s]
+[0m11:32:30.141069 [debug] [Thread-1 (]: Finished running node test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912
+[0m11:32:30.155527 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:32:30.156490 [debug] [MainThread]: On master: BEGIN
+[0m11:32:30.156490 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:32:30.158817 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:32:30.158817 [debug] [MainThread]: On master: COMMIT
+[0m11:32:30.159811 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:32:30.160757 [debug] [MainThread]: On master: COMMIT
+[0m11:32:30.164050 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:32:30.166065 [debug] [MainThread]: On master: Close
+[0m11:32:30.168369 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:32:30.169366 [debug] [MainThread]: Connection 'create_tarifas_main' was properly closed.
+[0m11:32:30.169366 [debug] [MainThread]: Connection 'list_tarifas_main' was properly closed.
+[0m11:32:30.171384 [debug] [MainThread]: Connection 'test.tarifas_scd2.relationships_stg_pagamentos_tarifa_key__tarifa_key__ref_stg_tarifas_contrato_.80b148e912' was properly closed.
+[0m11:32:30.172419 [debug] [MainThread]: Connection 'test.tarifas_scd2.dbt_utils_unique_combination_of_columns_stg_tarifas_contrato_tarifa_key__data_inicio.7af068e85d' was properly closed.
+[0m11:32:30.172419 [debug] [MainThread]: Connection 'test.tarifas_scd2.unique_stg_pagamentos_id_pagamento.eb2e330c60' was properly closed.
+[0m11:32:30.172419 [debug] [MainThread]: Connection 'test.tarifas_scd2.not_null_stg_tarifas_contrato_tarifa_key.6c2e396c96' was properly closed.
+[0m11:32:30.194008 [info ] [MainThread]: 
+[0m11:32:30.194516 [info ] [MainThread]: Finished running 16 data tests, 2 view models in 0 hours 0 minutes and 1.79 seconds (1.79s).
+[0m11:32:30.199538 [debug] [MainThread]: Command end result
+[0m11:32:30.254228 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\manifest.json
+[0m11:32:30.259234 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\semantic_manifest.json
+[0m11:32:30.264781 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\osi_document.json
+[0m11:32:30.278187 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Projetos\Codes\ufma\dbt-scd2-tarifas\target\run_results.json
+[0m11:32:30.279188 [info ] [MainThread]: 
+[0m11:32:30.279705 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:32:30.281728 [info ] [MainThread]: 
+[0m11:32:30.282731 [info ] [MainThread]: Done. PASS=18 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=18
+[0m11:32:30.284327 [debug] [MainThread]: Command `dbt build` succeeded at 11:32:30.284327 after 8.46 seconds
+[0m11:32:30.286346 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB60D40F20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB5FAEABD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CB64B6E2D0>]}
+[0m11:32:30.288370 [debug] [MainThread]: Flushing usage events
+[0m11:32:31.418081 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -229,3 +229,1405 @@ Finished 'compile' successfully for target 'dev' [207ms]
 Finished 'compile' with 1 warning for target 'dev' [68ms]
 13:57:43.082204 [info ]: Cached model count updated: 0 models (accurate)
 13:57:57.789613 [info ]: Loading profiles.yml
+==================== 2026-12-29T14:19:47.359138Z | dfe56374-c2ff-4657-95d3-63207f26040d ====================
+14:19:47.359284 [info ]: Started loading project
+14:19:47.360412 [info ]: Loading profiles.yml
+14:19:47.386036 [info ]: Finished loading project [  0.03s]
+==================== 2026-12-29T14:19:47.389270Z | 81e09417-1529-489d-9e7a-532e21e6b6ed ====================
+14:19:47.389403 [info ]: Started loading project
+14:19:47.390562 [info ]: Loading profiles.yml
+14:19:47.408561 [info ]:    Started resolving packages from packages.yml
+14:19:47.411125 [info ]:   Finished [  0.00s] resolving packages from packages.yml
+14:19:47.411769 [debug]:    Started loading packages
+14:19:47.414959 [debug]:     Loaded [  0.00s] packages
+14:19:47.415621 [info ]: Finished loading project [  0.03s]
+14:19:47.415787 [info ]: Started parsing
+14:19:47.455073 [debug]:    Started building model nodes
+14:19:47.455115 [debug]:    Started building model nodes
+14:19:47.455134 [debug]:   Finished [  0.00s] building model nodes
+14:19:47.455147 [debug]:   Finished [  0.00s] building model nodes
+14:19:47.455242 [debug]:    Started building model nodes
+14:19:47.455267 [debug]:   Finished [  0.00s] building model nodes
+14:19:47.456216 [debug]:    Started resolving data tests
+14:19:47.456260 [debug]:    Started resolving data tests
+14:19:47.456284 [debug]:    Started resolving data tests
+14:19:47.456339 [debug]:   Finished [  0.00s] resolving data tests
+14:19:47.456344 [debug]:   Finished [  0.00s] resolving data tests
+14:19:47.456344 [debug]:   Finished [  0.00s] resolving data tests
+14:19:47.457956 [debug]:    Started typechecking macros
+14:19:47.733848 [debug]:   Finished [  0.28s] typechecking macros
+14:19:47.734396 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:19:47.735187 [info ]: Finished parsing [  0.32s]
+14:19:47.735495 [info ]: Cached model count updated: 0 models (estimate)
+14:19:47.735512 [info ]: Cached model count updated: 0 models (accurate)
+14:19:47.735535 [info ]: Started scheduling
+14:19:47.735572 [info ]: Finished scheduling [  0.00s]
+14:19:47.735586 [debug]: Compilation - 0 nodes selected: {}
+14:19:47.735610 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:19:47.735625 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:19:47.735697 [info ]: Started scheduling
+14:19:47.735710 [info ]: Finished scheduling [  0.00s]
+14:19:47.737964 [info ]: Started building task graph
+14:19:47.738021 [info ]: Finished building task graph [  0.00s]
+14:19:48.063258 [info ]: Started scheduling
+14:19:48.063347 [info ]: Finished scheduling [  0.00s]
+14:19:48.063650 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [674ms]
+14:19:48.063738 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [704ms]
+14:19:48.069951 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:19:49.661767Z | 56e184f5-ea19-4e9f-81bc-efdc3ba67938 ====================
+14:19:49.661881 [info ]: Started loading project
+14:19:49.662870 [info ]: Loading profiles.yml
+14:19:49.666526 [info ]: Finished loading project [  0.00s]
+14:19:49.685499 [info ]: Cached model count updated: 0 models (estimate)
+14:19:49.685531 [info ]: Cached model count updated: 0 models (accurate)
+14:19:49.685559 [info ]: Started scheduling
+14:19:49.685593 [info ]: Finished scheduling [  0.00s]
+14:19:49.685613 [debug]: Compilation - 0 nodes selected: {}
+14:19:49.685636 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:19:49.687272 [info ]: Started building task graph
+14:19:49.687320 [info ]: Finished building task graph [  0.00s]
+14:19:49.739150 [info ]: Started scheduling
+14:19:49.739202 [info ]: Finished scheduling [  0.00s]
+14:19:49.739281 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [77ms]
+14:19:49.739375 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:19:49.860327Z | 1a737c1d-c924-4cef-9d1d-edca10b89ffd ====================
+14:19:49.860412 [info ]: Started loading project
+14:19:49.861052 [info ]: Loading profiles.yml
+14:19:49.865042 [info ]: Finished loading project [  0.00s]
+==================== 2026-12-29T14:19:49.867239Z | 0e35976a-a160-4af9-95af-17b058ea89d2 ====================
+14:19:49.867300 [info ]: Started loading project
+14:19:49.867925 [info ]: Loading profiles.yml
+14:19:49.888779 [info ]:    Started resolving packages from packages.yml
+14:19:50.235372 [info ]:   Finished [  0.35s] resolving packages from packages.yml (1 items)
+14:19:50.236375 [info ]: Auto installing dependencies while running `dbt compile`. To ensure dependencies are cached, run `dbt deps` to initialize a valid package-lock.yml.
+14:19:50.236510 [info ]: Installing packages
+14:19:50.250559 [info ]: Installing dbt-labs/dbt_utils
+14:19:51.827875 [info ]:  Installed dbt-labs/dbt_utils: 1.4.2
+14:19:51.829033 [info ]:  Installed 1 package
+14:19:51.844418 [debug]:    Started loading packages
+14:19:51.880257 [debug]:     Loaded [  0.04s] packages
+14:19:51.881032 [info ]: Finished loading project [  2.01s]
+14:19:51.881236 [info ]: Started parsing
+14:19:51.987479 [debug]:    Started building model nodes
+14:19:51.987532 [debug]:   Finished [  0.00s] building model nodes
+14:19:51.988438 [debug]:    Started resolving data tests
+14:19:51.988521 [debug]:   Finished [  0.00s] resolving data tests
+14:19:51.988743 [debug]:    Started building model nodes
+14:19:51.988785 [debug]:   Finished [  0.00s] building model nodes
+14:19:51.988869 [debug]:    Started building model nodes
+14:19:51.988903 [debug]:   Finished [  0.00s] building model nodes
+14:19:51.989594 [debug]:    Started resolving data tests
+14:19:51.989661 [debug]:   Finished [  0.00s] resolving data tests
+14:19:51.989673 [debug]:    Started resolving data tests
+14:19:51.989723 [debug]:   Finished [  0.00s] resolving data tests
+14:19:51.992090 [debug]:    Started building model nodes
+14:19:51.992140 [debug]:   Finished [  0.00s] building model nodes
+14:19:51.992957 [debug]:    Started resolving data tests
+14:19:51.993028 [debug]:   Finished [  0.00s] resolving data tests
+14:19:51.994249 [debug]:    Started typechecking macros
+14:19:52.461781 [debug]:   Finished [  0.47s] typechecking macros
+14:19:52.463473 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:19:52.466111 [info ]: Finished parsing [  0.58s]
+14:19:52.466906 [info ]: Cached model count updated: 0 models (estimate)
+14:19:52.466946 [info ]: Cached model count updated: 0 models (accurate)
+14:19:52.466984 [info ]: Started scheduling
+14:19:52.467029 [info ]: Finished scheduling [  0.00s]
+14:19:52.467326 [debug]: Compilation - 0 nodes selected: {}
+14:19:52.467400 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:19:52.467439 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:19:52.467633 [info ]: Started scheduling
+14:19:52.467695 [info ]: Finished scheduling [  0.00s]
+14:19:52.641085 [info ]: Started building task graph
+14:19:52.641189 [info ]: Finished building task graph [  0.00s]
+14:19:52.810532 [info ]: Started scheduling
+14:19:52.810612 [info ]: Finished scheduling [  0.00s]
+14:19:52.810859 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [2.9s]
+14:19:52.810951 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [3.0s]
+14:19:52.811041 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:19:54.868807Z | 8731a975-cc75-4886-b088-afcf5579f415 ====================
+14:19:54.868979 [info ]: Started loading project
+14:19:54.870797 [info ]: Loading profiles.yml
+14:19:54.891992 [info ]: Finished loading project [  0.02s]
+14:19:54.945417 [info ]: Cached model count updated: 0 models (estimate)
+14:19:54.945459 [info ]: Cached model count updated: 0 models (accurate)
+14:19:54.945494 [info ]: Started scheduling
+14:19:54.945534 [info ]: Finished scheduling [  0.00s]
+14:19:54.945565 [debug]: Compilation - 0 nodes selected: {}
+14:19:54.945605 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:19:55.012317 [info ]: Started building task graph
+14:19:55.012380 [info ]: Finished building task graph [  0.00s]
+14:19:55.065381 [info ]: Started scheduling
+14:19:55.065436 [info ]: Finished scheduling [  0.00s]
+14:19:55.065538 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [196ms]
+14:19:55.065763 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:20:21.201406Z | d7a4a4aa-ae73-4fd3-8665-d0dda2db07d3 ====================
+14:20:21.201512 [info ]: Started loading project
+14:20:21.202258 [info ]: Loading profiles.yml
+14:20:21.208860 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-29T14:20:21.211695Z | b131be12-ae95-453f-b500-7f876a1af5a4 ====================
+14:20:21.211774 [info ]: Started loading project
+14:20:21.212518 [info ]: Loading profiles.yml
+14:20:21.235141 [info ]: Loading packages.yml
+14:20:21.268115 [debug]:    Started loading packages
+14:20:21.281475 [debug]:     Loaded [  0.01s] packages
+14:20:21.282219 [info ]: Finished loading project [  0.07s]
+14:20:21.282414 [info ]: Started parsing
+14:20:23.258819 [debug]:    Started building model nodes
+14:20:23.258835 [debug]:    Started building model nodes
+14:20:23.258852 [debug]:   Finished [  0.00s] building model nodes
+14:20:23.258852 [debug]:   Finished [  0.00s] building model nodes
+14:20:23.259137 [debug]:    Started building model nodes
+14:20:23.259162 [debug]:   Finished [  0.00s] building model nodes
+14:20:23.259424 [debug]:    Started resolving data tests
+14:20:23.259425 [debug]:    Started resolving data tests
+14:20:23.259455 [debug]:   Finished [  0.00s] resolving data tests
+14:20:23.259455 [debug]:   Finished [  0.00s] resolving data tests
+14:20:23.260066 [debug]:    Started resolving data tests
+14:20:23.260125 [debug]:   Finished [  0.00s] resolving data tests
+14:20:23.273127 [debug]:    Started building model nodes
+14:20:23.273154 [debug]:   Finished [  0.00s] building model nodes
+14:20:23.273500 [debug]:    Started resolving data tests
+14:20:23.273524 [debug]:   Finished [  0.00s] resolving data tests
+14:20:23.274129 [debug]:    Started typechecking macros
+14:20:23.421062 [debug]:   Finished [  0.15s] typechecking macros
+14:20:23.421919 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:20:23.422750 [info ]: Finished parsing [  2.14s]
+14:20:23.423092 [info ]: Cached model count updated: 0 models (estimate)
+14:20:23.423107 [info ]: Cached model count updated: 0 models (accurate)
+14:20:23.423132 [info ]: Started scheduling
+14:20:23.423158 [info ]: Finished scheduling [  0.00s]
+14:20:23.423173 [debug]: Compilation - 0 nodes selected: {}
+14:20:23.423190 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:20:23.423201 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:20:23.423275 [info ]: Started scheduling
+14:20:23.423287 [info ]: Finished scheduling [  0.00s]
+14:20:23.495682 [info ]: Started building task graph
+14:20:23.495724 [info ]: Finished building task graph [  0.00s]
+14:20:23.557482 [info ]: Started scheduling
+14:20:23.557540 [info ]: Finished scheduling [  0.00s]
+14:20:23.557668 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [2.3s]
+14:20:23.557736 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [2.4s]
+14:20:23.560152 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:20:23.992378Z | 3de7a82f-941c-4e2c-ac65-9ea7f8877f5e ====================
+14:20:23.992479 [info ]: Started loading project
+14:20:23.993468 [info ]: Loading profiles.yml
+14:20:24.013362 [info ]: Finished loading project [  0.02s]
+==================== 2026-12-29T14:20:24.015340Z | cd5da9db-ee23-4d47-8df7-1574797058e6 ====================
+14:20:24.015402 [info ]: Started loading project
+14:20:24.016158 [info ]: Loading profiles.yml
+14:20:24.027203 [info ]: Loading packages.yml
+14:20:24.028140 [debug]:    Started loading packages
+14:20:24.040024 [debug]:     Loaded [  0.01s] packages
+14:20:24.041252 [info ]: Finished loading project [  0.03s]
+14:20:24.041574 [info ]: Started parsing (1 nodes)
+14:20:24.109608 [debug]:    Started building model nodes
+14:20:24.109608 [debug]:    Started building model nodes
+14:20:24.109648 [debug]:   Finished [  0.00s] building model nodes
+14:20:24.109648 [debug]:   Finished [  0.00s] building model nodes
+14:20:24.109712 [debug]:    Started building model nodes
+14:20:24.109742 [debug]:   Finished [  0.00s] building model nodes
+14:20:24.110156 [debug]:    Started resolving data tests
+14:20:24.110172 [debug]:    Started resolving data tests
+14:20:24.110209 [debug]:   Finished [  0.00s] resolving data tests
+14:20:24.110210 [debug]:   Finished [  0.00s] resolving data tests
+14:20:24.110406 [debug]:    Started resolving data tests
+14:20:24.110450 [debug]:   Finished [  0.00s] resolving data tests
+14:20:24.121544 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:20:24.122367 [debug]:    Started building model nodes
+14:20:24.122406 [debug]:   Finished [  0.00s] building model nodes
+14:20:24.122894 [debug]:    Started resolving data tests
+14:20:24.122942 [debug]:   Finished [  0.00s] resolving data tests
+14:20:24.123903 [debug]:    Started typechecking macros
+14:20:24.383334 [debug]:   Finished [  0.26s] typechecking macros
+14:20:24.384045 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:20:24.385338 [info ]: Finished parsing [  0.34s] (1 nodes, 0 skipped, 0 errors)
+14:20:24.386237 [info ]: Cached model count updated: 0 models (estimate)
+14:20:24.386274 [info ]: Cached model count updated: 0 models (accurate)
+14:20:24.386307 [info ]: Started scheduling
+14:20:24.386350 [info ]: Finished scheduling [  0.00s]
+14:20:24.386373 [debug]: Compilation - 0 nodes selected: {}
+14:20:24.386416 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:20:24.386443 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:20:24.386571 [info ]: Started scheduling
+14:20:24.386602 [info ]: Finished scheduling [  0.00s]
+14:20:24.449431 [info ]: Started building task graph
+14:20:24.449476 [info ]: Finished building task graph [  0.00s]
+14:20:24.506706 [info ]: Started scheduling
+14:20:24.506765 [info ]: Finished scheduling [  0.00s]
+14:20:24.506924 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [491ms]
+14:20:24.506996 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [514ms]
+14:20:24.509906 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:20:26.088444Z | 53eba8a0-1247-47b2-8a8d-7aeebb7bd532 ====================
+14:20:26.089686 [info ]: Started loading project
+14:20:26.093164 [info ]: Loading profiles.yml
+14:20:26.105861 [info ]: Finished loading project [  0.02s]
+14:20:26.142757 [info ]: Cached model count updated: 0 models (estimate)
+14:20:26.142783 [info ]: Cached model count updated: 0 models (accurate)
+14:20:26.142803 [info ]: Started scheduling
+14:20:26.142829 [info ]: Finished scheduling [  0.00s]
+14:20:26.142841 [debug]: Compilation - 0 nodes selected: {}
+14:20:26.142858 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:20:26.195267 [info ]: Started building task graph
+14:20:26.195308 [info ]: Finished building task graph [  0.00s]
+14:20:26.251579 [info ]: Started scheduling
+14:20:26.251629 [info ]: Finished scheduling [  0.00s]
+14:20:26.251737 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [163ms]
+14:20:26.251957 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:24:33.318511Z | 4f2ed0bd-1d08-47f7-914b-7beb41c55426 ====================
+14:24:33.318696 [info ]: Started loading project
+14:24:33.320141 [info ]: Loading profiles.yml
+14:24:33.373396 [info ]: Started parsing (1 nodes)
+14:24:33.407124 [info ]: Finished loading project [  0.09s]
+14:24:33.407825 [debug]:    Started building model nodes
+14:24:33.407860 [debug]:   Finished [  0.00s] building model nodes
+14:24:33.408332 [debug]:    Started resolving data tests
+14:24:33.408332 [debug]:    Started building model nodes
+14:24:33.408351 [debug]:   Finished [  0.00s] building model nodes
+14:24:33.408371 [debug]:   Finished [  0.00s] resolving data tests
+14:24:33.408374 [debug]:    Started building model nodes
+14:24:33.408386 [debug]:   Finished [  0.00s] building model nodes
+14:24:33.408805 [debug]:    Started resolving data tests
+14:24:33.408830 [debug]:   Finished [  0.00s] resolving data tests
+14:24:33.408860 [debug]:    Started resolving data tests
+14:24:33.408886 [debug]:   Finished [  0.00s] resolving data tests
+14:24:33.425913 [debug]: Finished parsing models/staging/_sources.yml [  0.02s]
+14:24:33.432487 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models\staging\_sources.yml:10:5
+14:24:33.450717 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models\staging\_sources.yml:10:5
+14:24:33.451113 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models\staging\_sources.yml:10:5
+14:24:33.451453 [debug]:    Started building model nodes
+14:24:33.451479 [debug]:   Finished [  0.00s] building model nodes
+14:24:33.451860 [debug]:    Started resolving data tests
+14:24:33.451886 [debug]:   Finished [  0.00s] resolving data tests
+14:24:33.452972 [debug]:    Started typechecking macros
+14:24:33.617038 [debug]:   Finished [  0.16s] typechecking macros
+14:24:33.646178 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:24:33.649548 [info ]: Finished parsing [  0.28s] (1 nodes, 0 skipped, 0 errors)
+14:24:33.654368 [info ]: Cached model count updated: 0 models (estimate)
+14:24:33.654394 [info ]: Cached model count updated: 0 models (accurate)
+14:24:33.654431 [info ]: Started scheduling
+14:24:33.660211 [info ]: Finished scheduling [  0.01s]
+14:24:33.660255 [debug]: Compilation - 0 nodes selected: {}
+14:24:33.660555 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+source:tarifas_scd2.raw.pagamentos +source:tarifas_scd2.raw.tarifas_contrato +source:tarifas_scd2.raw.tarifas_atual' does not match any enabled nodes
+14:24:33.660591 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:24:33.710409 [info ]: Started building task graph
+14:24:33.710456 [info ]: Finished building task graph [  0.00s]
+14:24:33.775643 [info ]: Started scheduling
+14:24:33.775879 [info ]: Finished scheduling [  0.00s]
+14:24:33.777661 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+14:24:33.777661 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings and 3 errors for target 'dev' [459ms]
+14:24:33.777757 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:24:35.363528Z | 0fd928bf-2d1d-4eb4-9d0d-f99fa708cec8 ====================
+14:24:35.363639 [info ]: Started loading project
+14:24:35.365181 [info ]: Loading profiles.yml
+14:24:35.373454 [info ]: Finished loading project [  0.01s]
+14:24:35.392485 [info ]: Cached model count updated: 0 models (estimate)
+14:24:35.392511 [info ]: Cached model count updated: 0 models (accurate)
+14:24:35.392538 [info ]: Started scheduling
+14:24:35.392569 [info ]: Finished scheduling [  0.00s]
+14:24:35.392582 [debug]: Compilation - 0 nodes selected: {}
+14:24:35.392598 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:24:35.431662 [info ]: Started building task graph
+14:24:35.431719 [info ]: Finished building task graph [  0.00s]
+14:24:35.471823 [info ]: Started scheduling
+14:24:35.471873 [info ]: Finished scheduling [  0.00s]
+14:24:35.471976 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [108ms]
+14:24:35.472177 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:09.485047Z | 1195e793-b644-448a-ba99-ca56be21d4f1 ====================
+14:25:09.485202 [info ]: Started loading project
+14:25:09.486499 [info ]: Loading profiles.yml
+14:25:09.513444 [info ]: Started parsing (1 nodes)
+14:25:09.552119 [info ]: Finished loading project [  0.07s]
+14:25:09.553070 [debug]:    Started building model nodes
+14:25:09.553114 [debug]:   Finished [  0.00s] building model nodes
+14:25:09.553158 [debug]:    Started building model nodes
+14:25:09.553177 [debug]:   Finished [  0.00s] building model nodes
+14:25:09.553196 [debug]:    Started building model nodes
+14:25:09.553216 [debug]:   Finished [  0.00s] building model nodes
+14:25:09.553856 [debug]:    Started resolving data tests
+14:25:09.553889 [debug]:   Finished [  0.00s] resolving data tests
+14:25:09.554042 [debug]:    Started resolving data tests
+14:25:09.554093 [debug]:   Finished [  0.00s] resolving data tests
+14:25:09.554297 [debug]:    Started resolving data tests
+14:25:09.554325 [debug]:   Finished [  0.00s] resolving data tests
+14:25:09.555499 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:25:09.556096 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models\staging\_sources.yml:8:5
+14:25:09.556498 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models\staging\_sources.yml:8:5
+14:25:09.556754 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models\staging\_sources.yml:8:5
+14:25:09.557097 [debug]:    Started building model nodes
+14:25:09.557116 [debug]:   Finished [  0.00s] building model nodes
+14:25:09.557490 [debug]:    Started resolving data tests
+14:25:09.557512 [debug]:   Finished [  0.00s] resolving data tests
+14:25:09.558481 [debug]:    Started typechecking macros
+14:25:09.737579 [debug]:   Finished [  0.18s] typechecking macros
+14:25:09.738681 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:25:09.743275 [info ]: Finished parsing [  0.23s] (1 nodes, 0 skipped, 0 errors)
+14:25:09.746592 [info ]: Cached model count updated: 0 models (estimate)
+14:25:09.746630 [info ]: Cached model count updated: 0 models (accurate)
+14:25:09.746687 [info ]: Started scheduling
+14:25:09.746764 [info ]: Finished scheduling [  0.00s]
+14:25:09.746790 [debug]: Compilation - 0 nodes selected: {}
+14:25:09.746827 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+source:tarifas_scd2.raw.pagamentos +source:tarifas_scd2.raw.tarifas_atual +source:tarifas_scd2.raw.tarifas_contrato' does not match any enabled nodes
+14:25:09.746850 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:11.589804 [info ]: Started building task graph
+14:25:11.589868 [info ]: Finished building task graph [  0.00s]
+14:25:11.662097 [info ]: Started scheduling
+14:25:11.662181 [info ]: Finished scheduling [  0.00s]
+14:25:11.662765 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+14:25:11.662765 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings and 3 errors for target 'dev' [2.2s]
+14:25:11.662882 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:13.250370Z | 6eadbe1d-447a-4d0d-82a4-17f1f46dfaca ====================
+14:25:13.250581 [info ]: Started loading project
+14:25:13.251477 [info ]: Loading profiles.yml
+14:25:13.264839 [info ]: Finished loading project [  0.01s]
+14:25:13.296093 [info ]: Cached model count updated: 0 models (estimate)
+14:25:13.296121 [info ]: Cached model count updated: 0 models (accurate)
+14:25:13.296151 [info ]: Started scheduling
+14:25:13.296187 [info ]: Finished scheduling [  0.00s]
+14:25:13.296203 [debug]: Compilation - 0 nodes selected: {}
+14:25:13.296224 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:13.333492 [info ]: Started building task graph
+14:25:13.333528 [info ]: Finished building task graph [  0.00s]
+14:25:13.370833 [info ]: Started scheduling
+14:25:13.370887 [info ]: Finished scheduling [  0.00s]
+14:25:13.371001 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [120ms]
+14:25:13.371214 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:19.587987Z | 47ffa291-5171-4804-8dc8-08a9f968c320 ====================
+14:25:19.588082 [info ]: Started loading project
+14:25:19.588808 [info ]: Loading profiles.yml
+14:25:19.597197 [info ]: Started parsing (1 nodes)
+14:25:19.646794 [info ]: Finished loading project [  0.06s]
+14:25:19.648183 [debug]:    Started building model nodes
+14:25:19.648223 [debug]:   Finished [  0.00s] building model nodes
+14:25:19.648253 [debug]:    Started building model nodes
+14:25:19.648284 [debug]:   Finished [  0.00s] building model nodes
+14:25:19.648353 [debug]:    Started building model nodes
+14:25:19.648384 [debug]:   Finished [  0.00s] building model nodes
+14:25:19.648789 [debug]:    Started resolving data tests
+14:25:19.648835 [debug]:   Finished [  0.00s] resolving data tests
+14:25:19.648894 [debug]:    Started resolving data tests
+14:25:19.648963 [debug]:   Finished [  0.00s] resolving data tests
+14:25:19.649622 [debug]:    Started resolving data tests
+14:25:19.649707 [debug]:   Finished [  0.00s] resolving data tests
+14:25:19.651669 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:25:19.669212 [debug]:    Started building model nodes
+14:25:19.669246 [debug]:   Finished [  0.00s] building model nodes
+14:25:19.669675 [debug]:    Started resolving data tests
+14:25:19.669700 [debug]:   Finished [  0.00s] resolving data tests
+14:25:19.670277 [debug]:    Started typechecking macros
+14:25:19.824886 [debug]:   Finished [  0.15s] typechecking macros
+14:25:19.825387 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:25:19.826323 [info ]: Finished parsing [  0.23s] (1 nodes, 0 skipped, 0 errors)
+14:25:19.828385 [info ]: Cached model count updated: 0 models (estimate)
+14:25:19.828410 [info ]: Cached model count updated: 0 models (accurate)
+14:25:19.828454 [info ]: Started scheduling
+14:25:19.828503 [info ]: Finished scheduling [  0.00s]
+14:25:19.828518 [debug]: Compilation - 0 nodes selected: {}
+14:25:19.828544 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+source:tarifas_scd2.raw.tarifas_contrato +source:tarifas_scd2.raw.pagamentos +source:tarifas_scd2.raw.tarifas_atual' does not match any enabled nodes
+14:25:19.828560 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:19.877644 [info ]: Started building task graph
+14:25:19.877685 [info ]: Finished building task graph [  0.00s]
+14:25:19.922164 [info ]: Started scheduling
+14:25:19.922236 [info ]: Finished scheduling [  0.00s]
+14:25:19.922953 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [334ms]
+14:25:19.923042 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:21.473303Z | 59f1129e-86a1-40a7-8c34-b7bba65f5b4c ====================
+14:25:21.473415 [info ]: Started loading project
+14:25:21.474061 [info ]: Loading profiles.yml
+14:25:21.478531 [info ]: Finished loading project [  0.01s]
+14:25:21.506608 [info ]: Cached model count updated: 0 models (estimate)
+14:25:21.506637 [info ]: Cached model count updated: 0 models (accurate)
+14:25:21.506664 [info ]: Started scheduling
+14:25:21.506696 [info ]: Finished scheduling [  0.00s]
+14:25:21.506709 [debug]: Compilation - 0 nodes selected: {}
+14:25:21.506738 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:21.553109 [info ]: Started building task graph
+14:25:21.553144 [info ]: Finished building task graph [  0.00s]
+14:25:21.599718 [info ]: Started scheduling
+14:25:21.599800 [info ]: Finished scheduling [  0.00s]
+14:25:21.599952 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [126ms]
+14:25:21.600594 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:29.414961Z | 81900d79-119a-44d6-a53e-588c90ae5b8b ====================
+14:25:29.415046 [info ]: Started loading project
+14:25:29.415712 [info ]: Loading profiles.yml
+14:25:29.432060 [info ]: Started parsing (1 nodes)
+14:25:29.491259 [info ]: Finished loading project [  0.08s]
+14:25:29.492227 [debug]:    Started building model nodes
+14:25:29.492261 [debug]:   Finished [  0.00s] building model nodes
+14:25:29.492315 [debug]:    Started building model nodes
+14:25:29.492336 [debug]:   Finished [  0.00s] building model nodes
+14:25:29.492429 [debug]:    Started building model nodes
+14:25:29.492457 [debug]:   Finished [  0.00s] building model nodes
+14:25:29.492703 [debug]:    Started resolving data tests
+14:25:29.492735 [debug]:   Finished [  0.00s] resolving data tests
+14:25:29.492756 [debug]:    Started resolving data tests
+14:25:29.492786 [debug]:   Finished [  0.00s] resolving data tests
+14:25:29.493281 [debug]:    Started resolving data tests
+14:25:29.493350 [debug]:   Finished [  0.00s] resolving data tests
+14:25:29.494677 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:25:29.495541 [debug]:    Started building model nodes
+14:25:29.495565 [debug]:   Finished [  0.00s] building model nodes
+14:25:29.495951 [debug]:    Started resolving data tests
+14:25:29.495992 [debug]:   Finished [  0.00s] resolving data tests
+14:25:29.496542 [debug]:    Started typechecking macros
+14:25:29.674396 [debug]:   Finished [  0.18s] typechecking macros
+14:25:29.674983 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:25:29.676350 [info ]: Finished parsing [  0.24s] (1 nodes, 0 skipped, 0 errors)
+14:25:29.678668 [info ]: Cached model count updated: 0 models (estimate)
+14:25:29.678695 [info ]: Cached model count updated: 0 models (accurate)
+14:25:29.678730 [info ]: Started scheduling
+14:25:29.678781 [info ]: Finished scheduling [  0.00s]
+14:25:29.678798 [debug]: Compilation - 0 nodes selected: {}
+14:25:29.678823 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+source:tarifas_scd2.raw.tarifas_contrato +source:tarifas_scd2.raw.tarifas_atual +source:tarifas_scd2.raw.pagamentos' does not match any enabled nodes
+14:25:29.678839 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:29.740844 [info ]: Started building task graph
+14:25:29.740920 [info ]: Finished building task graph [  0.00s]
+14:25:29.805122 [info ]: Started scheduling
+14:25:29.805239 [info ]: Finished scheduling [  0.00s]
+14:25:29.806052 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [391ms]
+14:25:29.806204 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:31.427029Z | ca9953b0-07d4-4db7-8be2-1ca8b421be9c ====================
+14:25:31.427112 [info ]: Started loading project
+14:25:31.428341 [info ]: Loading profiles.yml
+14:25:31.440105 [info ]: Finished loading project [  0.01s]
+14:25:31.457811 [info ]: Cached model count updated: 0 models (estimate)
+14:25:31.457840 [info ]: Cached model count updated: 0 models (accurate)
+14:25:31.457868 [info ]: Started scheduling
+14:25:31.457900 [info ]: Finished scheduling [  0.00s]
+14:25:31.457913 [debug]: Compilation - 0 nodes selected: {}
+14:25:31.457930 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:31.498390 [info ]: Started building task graph
+14:25:31.498430 [info ]: Finished building task graph [  0.00s]
+14:25:31.542075 [info ]: Started scheduling
+14:25:31.542125 [info ]: Finished scheduling [  0.00s]
+14:25:31.542230 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [115ms]
+14:25:31.543004 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T14:25:40.664092Z | 11675608-27cb-4f87-b0e6-6be5b5cbfdcc ====================
+14:25:40.664242 [info ]: Started loading project
+14:25:40.665839 [info ]: Loading profiles.yml
+14:25:40.679861 [info ]: Finished loading project [  0.02s]
+==================== 2026-12-29T14:25:40.681878Z | 05a20cc1-4a99-4a35-b6c5-2a347bac74a7 ====================
+14:25:40.681955 [info ]: Started loading project
+14:25:40.683156 [info ]: Loading profiles.yml
+14:25:40.766458 [info ]: Loading packages.yml
+14:25:40.794158 [debug]:    Started loading packages
+14:25:40.812543 [debug]:     Loaded [  0.02s] packages
+14:25:40.813787 [info ]: Finished loading project [  0.13s]
+14:25:40.814166 [info ]: Started parsing (2 nodes)
+14:25:40.911423 [debug]:    Started building model nodes
+14:25:40.911470 [debug]:   Finished [  0.00s] building model nodes
+14:25:40.911659 [debug]:    Started building model nodes
+14:25:40.911697 [debug]:   Finished [  0.00s] building model nodes
+14:25:40.911709 [debug]:    Started building model nodes
+14:25:40.911736 [debug]:   Finished [  0.00s] building model nodes
+14:25:40.912161 [debug]:    Started resolving data tests
+14:25:40.912227 [debug]:   Finished [  0.00s] resolving data tests
+14:25:40.912489 [debug]:    Started resolving data tests
+14:25:40.912547 [debug]:   Finished [  0.00s] resolving data tests
+14:25:40.912623 [debug]:    Started resolving data tests
+14:25:40.912677 [debug]:   Finished [  0.00s] resolving data tests
+14:25:40.914719 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:25:40.974357 [debug]:    Started building model nodes
+14:25:40.993663 [debug]:   Finished [  0.02s] building model nodes
+14:25:40.994498 [debug]:    Started resolving data tests
+14:25:40.994574 [debug]:   Finished [  0.00s] resolving data tests
+14:25:40.996742 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.08s]
+14:25:40.998446 [debug]:    Started typechecking macros
+14:25:41.177784 [debug]:   Finished [  0.18s] typechecking macros
+14:25:41.179840 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:25:41.180766 [info ]: Finished parsing [  0.37s] (2 nodes, 0 skipped, 0 errors)
+14:25:41.181205 [info ]: Cached model count updated: 1 models (estimate)
+14:25:41.181224 [info ]: Cached model count updated: 1 models (accurate)
+14:25:41.181623 [info ]: Started scheduling
+14:25:41.181664 [info ]: Finished scheduling [  0.00s]
+14:25:41.181681 [debug]: Compilation - 0 nodes selected: {}
+14:25:41.181704 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:25:41.181721 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:41.181795 [info ]: Started scheduling
+14:25:41.182659 [info ]: Finished scheduling [  0.00s]
+14:25:41.247469 [info ]: Started building task graph
+14:25:41.247512 [info ]: Finished building task graph [  0.00s]
+14:25:41.310680 [info ]: Started scheduling
+14:25:41.310760 [info ]: Finished scheduling [  0.00s]
+14:25:41.310954 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [629ms]
+14:25:41.311052 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [646ms]
+14:25:41.315915 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:42.913364Z | 609267e0-54ba-49bd-9bfd-ebc349a74d02 ====================
+14:25:42.913486 [info ]: Started loading project
+14:25:42.914557 [info ]: Loading profiles.yml
+14:25:42.923133 [info ]: Finished loading project [  0.01s]
+14:25:42.953553 [info ]: Cached model count updated: 1 models (estimate)
+14:25:42.953583 [info ]: Cached model count updated: 1 models (accurate)
+14:25:42.953615 [info ]: Started scheduling
+14:25:42.953652 [info ]: Finished scheduling [  0.00s]
+14:25:42.953669 [debug]: Compilation - 0 nodes selected: {}
+14:25:42.953687 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:43.030953 [info ]: Started building task graph
+14:25:43.031084 [info ]: Finished building task graph [  0.00s]
+14:25:43.146821 [info ]: Started scheduling
+14:25:43.146879 [info ]: Finished scheduling [  0.00s]
+14:25:43.147102 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [233ms]
+14:25:43.147635 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:43.481970Z | ff2f2f41-f78c-4ab7-9375-19ebc4844db7 ====================
+14:25:43.482101 [info ]: Started loading project
+14:25:43.483077 [info ]: Loading profiles.yml
+14:25:43.488868 [info ]: Finished loading project [  0.01s]
+14:25:43.516460 [info ]: Cached model count updated: 1 models (estimate)
+14:25:43.516493 [info ]: Cached model count updated: 1 models (accurate)
+14:25:43.516533 [info ]: Started scheduling
+14:25:43.517503 [info ]: Finished scheduling [  0.00s]
+14:25:43.517558 [debug]: Compilation - 0 nodes selected: {}
+14:25:43.518268 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.tarifas_scd2.stg_tarifas_contrato' does not match any enabled nodes
+14:25:43.518312 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:43.587797 [info ]: Started building task graph
+14:25:43.587846 [info ]: Finished building task graph [  0.00s]
+14:25:43.640977 [info ]: Started scheduling
+14:25:43.641040 [info ]: Finished scheduling [  0.00s]
+14:25:43.641268 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [159ms]
+14:25:43.641455 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:45.235897Z | 9e73b1ac-ab1f-4997-ac5e-ed6e25a10ae7 ====================
+14:25:45.236008 [info ]: Started loading project
+14:25:45.236833 [info ]: Loading profiles.yml
+14:25:45.242264 [info ]: Finished loading project [  0.01s]
+14:25:45.266790 [info ]: Cached model count updated: 1 models (estimate)
+14:25:45.266816 [info ]: Cached model count updated: 1 models (accurate)
+14:25:45.266845 [info ]: Started scheduling
+14:25:45.266880 [info ]: Finished scheduling [  0.00s]
+14:25:45.266893 [debug]: Compilation - 0 nodes selected: {}
+14:25:45.266911 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:45.307738 [info ]: Started building task graph
+14:25:45.307775 [info ]: Finished building task graph [  0.00s]
+14:25:45.355983 [info ]: Started scheduling
+14:25:45.356042 [info ]: Finished scheduling [  0.00s]
+14:25:45.356133 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [120ms]
+14:25:45.357106 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:47.388407Z | a727e109-cb57-4eb4-a9a6-5af77760f8ca ====================
+14:25:47.388513 [info ]: Started loading project
+14:25:47.389242 [info ]: Loading profiles.yml
+14:25:47.393632 [info ]: Finished loading project [  0.01s]
+14:25:47.413370 [info ]: Cached model count updated: 1 models (estimate)
+14:25:47.413396 [info ]: Cached model count updated: 1 models (accurate)
+14:25:47.413434 [info ]: Started scheduling
+14:25:47.413476 [info ]: Finished scheduling [  0.00s]
+14:25:47.413493 [debug]: Compilation - 0 nodes selected: {}
+14:25:47.413520 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.tarifas_scd2.stg_tarifas_contrato' does not match any enabled nodes
+14:25:47.413536 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:47.454586 [info ]: Started building task graph
+14:25:47.454623 [info ]: Finished building task graph [  0.00s]
+14:25:47.492128 [info ]: Started scheduling
+14:25:47.492181 [info ]: Finished scheduling [  0.00s]
+14:25:47.492268 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [103ms]
+14:25:47.492332 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:49.080802Z | 904874bc-7b9a-4877-9d92-bc2247e5c942 ====================
+14:25:49.081009 [info ]: Started loading project
+14:25:49.083637 [info ]: Loading profiles.yml
+14:25:49.093248 [info ]: Finished loading project [  0.01s]
+14:25:49.112393 [info ]: Cached model count updated: 1 models (estimate)
+14:25:49.112420 [info ]: Cached model count updated: 1 models (accurate)
+14:25:49.112447 [info ]: Started scheduling
+14:25:49.112481 [info ]: Finished scheduling [  0.00s]
+14:25:49.112493 [debug]: Compilation - 0 nodes selected: {}
+14:25:49.112513 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:25:49.173120 [info ]: Started building task graph
+14:25:49.173161 [info ]: Finished building task graph [  0.00s]
+14:25:49.271147 [info ]: Started scheduling
+14:25:49.271211 [info ]: Finished scheduling [  0.00s]
+14:25:49.271308 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [190ms]
+14:25:49.271572 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:50.552453Z | d7d28b3b-1624-4e60-b6c5-a5cea89dca42 ====================
+14:25:50.552526 [info ]: Started loading project
+14:25:50.553416 [info ]: Loading profiles.yml
+14:25:50.574808 [info ]: Started parsing (1 nodes)
+14:25:50.609082 [info ]: Finished loading project [  0.06s]
+14:25:50.610945 [debug]:    Started building model nodes
+14:25:50.610972 [debug]:   Finished [  0.00s] building model nodes
+14:25:50.610991 [debug]:    Started building model nodes
+14:25:50.611006 [debug]:   Finished [  0.00s] building model nodes
+14:25:50.611091 [debug]:    Started building model nodes
+14:25:50.611115 [debug]:   Finished [  0.00s] building model nodes
+14:25:50.611356 [debug]:    Started resolving data tests
+14:25:50.611370 [debug]:    Started resolving data tests
+14:25:50.611380 [debug]:   Finished [  0.00s] resolving data tests
+14:25:50.611386 [debug]:   Finished [  0.00s] resolving data tests
+14:25:50.611734 [debug]:    Started resolving data tests
+14:25:50.611771 [debug]:   Finished [  0.00s] resolving data tests
+14:25:50.623075 [debug]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:22:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:22:9
+14:25:50.623180 [debug]:    Started building model nodes
+14:25:50.623608 [debug]:   Finished [  0.00s] building model nodes
+14:25:50.624027 [debug]:    Started resolving data tests
+14:25:50.624054 [debug]:   Finished [  0.00s] resolving data tests
+14:25:50.624251 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.01s]
+14:25:50.624665 [debug]:    Started typechecking macros
+14:25:50.780151 [debug]:   Finished [  0.16s] typechecking macros
+14:25:50.782731 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:25:50.783748 [info ]: Finished parsing [  0.21s] (1 nodes, 0 skipped, 0 errors)
+14:25:50.786624 [info ]: Cached model count updated: 1 models (estimate)
+14:25:50.786654 [info ]: Cached model count updated: 1 models (accurate)
+14:25:50.786688 [info ]: Started scheduling
+14:25:50.788559 [info ]: Finished scheduling [  0.00s]
+14:25:50.788628 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:25:50.849498 [info ]: Started building task graph
+14:25:50.878559 [info ]: Finished building task graph [  0.03s]
+14:25:50.940937 [info ]: Started rendering (1 nodes)
+14:25:50.943048 [info ]: Started model main.stg_tarifas_contrato
+14:25:50.944231 [debug]: Started rendering model main.stg_tarifas_contrato
+14:25:51.006656 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:22:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:22:9
+14:25:51.008303 [debug]: Finished rendering [  0.06s] model main.stg_tarifas_contrato [error]
+14:25:51.008332 [info ]: Finished rendering [  0.07s] (1 nodes, 0 skipped, 1 errors)
+14:25:51.009632 [info ]: Started analyzing (1 nodes)
+14:25:51.009649 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:25:51.010088 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:25:51.010105 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:25:51.010113 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.06s]
+14:25:51.020850 [info ]: Started scheduling
+14:25:51.021030 [info ]: Finished scheduling [  0.00s]
+14:25:51.022368 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning and 1 error for target 'dev' [469ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:25:51.023845 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:25:52.645955Z | b3d6566a-421d-47fb-bd8f-41de14516901 ====================
+14:25:52.646040 [info ]: Started loading project
+14:25:52.646866 [info ]: Loading profiles.yml
+14:25:52.652816 [info ]: Finished loading project [  0.01s]
+14:25:52.672473 [info ]: Cached model count updated: 1 models (estimate)
+14:25:52.672500 [info ]: Cached model count updated: 1 models (accurate)
+14:25:52.672527 [info ]: Started scheduling
+14:25:52.672571 [info ]: Finished scheduling [  0.00s]
+14:25:52.672585 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:25:52.718451 [info ]: Started building task graph
+14:25:52.718506 [info ]: Finished building task graph [  0.00s]
+14:25:52.754604 [info ]: Started rendering (1 nodes)
+14:25:52.754640 [info ]: Started model main.stg_tarifas_contrato
+14:25:52.754651 [debug]: Started rendering model main.stg_tarifas_contrato
+14:25:52.755986 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:22:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:22:9
+14:25:52.756051 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:25:52.756065 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:25:52.756090 [info ]: Started analyzing (1 nodes)
+14:25:52.756098 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:25:52.756110 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:25:52.756115 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:25:52.756120 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:25:52.760306 [info ]: Started scheduling
+14:25:52.760360 [info ]: Finished scheduling [  0.00s]
+14:25:52.760473 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'dev' [114ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:25:52.760718 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:12.129645Z | 08fd9799-0896-4fbf-966c-53ff3350183b ====================
+14:26:12.129779 [info ]: Started loading project
+14:26:12.130834 [info ]: Loading profiles.yml
+14:26:12.141140 [info ]: Started parsing (1 nodes)
+14:26:12.194336 [info ]: Finished loading project [  0.06s]
+14:26:12.195208 [debug]:    Started building model nodes
+14:26:12.195256 [debug]:   Finished [  0.00s] building model nodes
+14:26:12.195293 [debug]:    Started building model nodes
+14:26:12.195316 [debug]:   Finished [  0.00s] building model nodes
+14:26:12.195481 [debug]:    Started building model nodes
+14:26:12.195516 [debug]:   Finished [  0.00s] building model nodes
+14:26:12.196394 [debug]:    Started resolving data tests
+14:26:12.196515 [debug]:   Finished [  0.00s] resolving data tests
+14:26:12.196528 [debug]:    Started resolving data tests
+14:26:12.196576 [debug]:   Finished [  0.00s] resolving data tests
+14:26:12.196870 [debug]:    Started resolving data tests
+14:26:12.196916 [debug]:   Finished [  0.00s] resolving data tests
+14:26:12.200364 [debug]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:12.200516 [debug]:    Started building model nodes
+14:26:12.201268 [debug]:   Finished [  0.00s] building model nodes
+14:26:12.201797 [debug]:    Started resolving data tests
+14:26:12.201837 [debug]:   Finished [  0.00s] resolving data tests
+14:26:12.202105 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.00s]
+14:26:12.202614 [debug]:    Started typechecking macros
+14:26:12.371353 [debug]:   Finished [  0.17s] typechecking macros
+14:26:12.371935 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:26:12.372812 [info ]: Finished parsing [  0.23s] (1 nodes, 0 skipped, 0 errors)
+14:26:12.374440 [info ]: Cached model count updated: 1 models (estimate)
+14:26:12.374458 [info ]: Cached model count updated: 1 models (accurate)
+14:26:12.374485 [info ]: Started scheduling
+14:26:12.374535 [info ]: Finished scheduling [  0.00s]
+14:26:12.374555 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:12.420860 [info ]: Started building task graph
+14:26:12.420922 [info ]: Finished building task graph [  0.00s]
+14:26:12.458633 [info ]: Started rendering (1 nodes)
+14:26:12.458670 [info ]: Started model main.stg_tarifas_contrato
+14:26:12.458681 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:12.460092 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:12.460157 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:26:12.460172 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:26:12.460197 [info ]: Started analyzing (1 nodes)
+14:26:12.460205 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:12.460220 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:26:12.460224 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:26:12.460230 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:12.463899 [info ]: Started scheduling
+14:26:12.463974 [info ]: Finished scheduling [  0.00s]
+14:26:12.464501 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning and 1 error for target 'dev' [334ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:26:12.464588 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:14.074142Z | fd69e8d9-badd-4e35-a71c-4e92d93c67f6 ====================
+14:26:14.074227 [info ]: Started loading project
+14:26:14.074823 [info ]: Loading profiles.yml
+14:26:14.084713 [info ]: Finished loading project [  0.01s]
+14:26:14.108355 [info ]: Cached model count updated: 1 models (estimate)
+14:26:14.108382 [info ]: Cached model count updated: 1 models (accurate)
+14:26:14.108410 [info ]: Started scheduling
+14:26:14.108451 [info ]: Finished scheduling [  0.00s]
+14:26:14.108469 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:14.154985 [info ]: Started building task graph
+14:26:14.155041 [info ]: Finished building task graph [  0.00s]
+14:26:14.189961 [info ]: Started rendering (1 nodes)
+14:26:14.189998 [info ]: Started model main.stg_tarifas_contrato
+14:26:14.190009 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:14.191411 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:14.191474 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:26:14.191491 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:26:14.191517 [info ]: Started analyzing (1 nodes)
+14:26:14.191522 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:14.191533 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:26:14.191538 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:26:14.191543 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:14.194321 [info ]: Started scheduling
+14:26:14.194361 [info ]: Finished scheduling [  0.00s]
+14:26:14.194460 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'dev' [120ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:26:14.194632 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:15.690895Z | 9a9cf7d7-4916-40da-83f6-508f06d11792 ====================
+14:26:15.690967 [info ]: Started loading project
+14:26:15.691806 [info ]: Loading profiles.yml
+14:26:15.699609 [info ]: Started parsing (1 nodes)
+14:26:15.747863 [info ]: Finished loading project [  0.06s]
+14:26:15.749298 [debug]:    Started building model nodes
+14:26:15.749337 [debug]:   Finished [  0.00s] building model nodes
+14:26:15.749341 [debug]:    Started building model nodes
+14:26:15.749359 [debug]:   Finished [  0.00s] building model nodes
+14:26:15.749458 [debug]:    Started building model nodes
+14:26:15.749474 [debug]:   Finished [  0.00s] building model nodes
+14:26:15.749877 [debug]:    Started resolving data tests
+14:26:15.749906 [debug]:   Finished [  0.00s] resolving data tests
+14:26:15.749918 [debug]:    Started resolving data tests
+14:26:15.749951 [debug]:   Finished [  0.00s] resolving data tests
+14:26:15.750074 [debug]:    Started resolving data tests
+14:26:15.750125 [debug]:   Finished [  0.00s] resolving data tests
+14:26:15.775771 [debug]:    Started building model nodes
+14:26:15.776634 [debug]:   Finished [  0.00s] building model nodes
+14:26:15.777177 [debug]:    Started resolving data tests
+14:26:15.777217 [debug]:   Finished [  0.00s] resolving data tests
+14:26:15.777451 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.03s]
+14:26:15.778091 [debug]:    Started typechecking macros
+14:26:15.908247 [debug]: Ignoring unsupported LSP notification
+14:26:15.934619 [debug]:   Finished [  0.16s] typechecking macros
+14:26:15.935545 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:26:15.937081 [info ]: Finished parsing [  0.24s] (1 nodes, 0 skipped, 0 errors)
+14:26:15.939238 [info ]: Cached model count updated: 1 models (estimate)
+14:26:15.939269 [info ]: Cached model count updated: 1 models (accurate)
+14:26:15.939313 [info ]: Started scheduling
+14:26:15.939387 [info ]: Finished scheduling [  0.00s]
+14:26:15.939411 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:15.985653 [info ]: Started building task graph
+14:26:15.985716 [info ]: Finished building task graph [  0.00s]
+14:26:16.024333 [info ]: Started rendering (1 nodes)
+14:26:16.024375 [info ]: Started model main.stg_tarifas_contrato
+14:26:16.024386 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:16.060101 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:26:16.062482 [debug]: Finished rendering [  0.04s] model main.stg_tarifas_contrato [success]
+14:26:16.062516 [info ]: Finished rendering [  0.04s] (1 nodes, 0 skipped, 0 errors)
+14:26:16.062541 [info ]: Started analyzing (1 nodes)
+14:26:16.062550 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:16.132610 [debug]: Finished analyzing [  0.07s] model main.stg_tarifas_contrato [success]
+14:26:16.132646 [info ]: Finished analyzing [  0.07s] (1 nodes, 0 skipped, 0 errors)
+14:26:16.132656 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.11s]
+14:26:16.135544 [info ]: Started scheduling
+14:26:16.135616 [info ]: Finished scheduling [  0.00s]
+14:26:16.136934 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [446ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:26:16.137024 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:16.215886Z | 2d5f7bbd-eda5-4349-8eaa-b1d5da8390d2 ====================
+14:26:16.215989 [info ]: Started loading project
+14:26:16.216721 [info ]: Loading profiles.yml
+14:26:16.222426 [info ]: Finished loading project [  0.01s]
+14:26:16.242490 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [26ms]
+14:26:16.242576 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:17.857145Z | f9e903e1-ea33-4d7e-8134-eec52064ecb1 ====================
+14:26:17.857216 [info ]: Started loading project
+14:26:17.857957 [info ]: Loading profiles.yml
+14:26:17.862790 [info ]: Finished loading project [  0.01s]
+14:26:17.878319 [info ]: Cached model count updated: 1 models (estimate)
+14:26:17.878345 [info ]: Cached model count updated: 1 models (accurate)
+14:26:17.878372 [info ]: Started scheduling
+14:26:17.878420 [info ]: Finished scheduling [  0.00s]
+14:26:17.878437 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:17.917907 [info ]: Started building task graph
+14:26:17.917961 [info ]: Finished building task graph [  0.00s]
+14:26:17.950672 [info ]: Started rendering (1 nodes)
+14:26:17.950707 [info ]: Started model main.stg_tarifas_contrato
+14:26:17.950718 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:17.994700 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:26:17.995187 [debug]: Finished rendering [  0.04s] model main.stg_tarifas_contrato [success]
+14:26:17.995266 [info ]: Finished rendering [  0.04s] (1 nodes, 0 skipped, 0 errors)
+14:26:17.995325 [info ]: Started analyzing (1 nodes)
+14:26:17.995343 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:17.997638 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:17.997707 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:17.997731 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.05s]
+14:26:18.006585 [info ]: Started scheduling
+14:26:18.006700 [info ]: Finished scheduling [  0.00s]
+14:26:18.007073 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [149ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:26:18.008591 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:18.334609Z | 87c3b878-bb11-4f4c-9d6f-4bfb4a38fa72 ====================
+14:26:18.334680 [info ]: Started loading project
+14:26:18.335306 [info ]: Loading profiles.yml
+14:26:18.339615 [info ]: Finished loading project [  0.00s]
+14:26:18.357113 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [22ms]
+14:26:18.357185 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:20.013692Z | 2b55d30c-e789-4aee-8942-4a976f3aac3f ====================
+14:26:20.013781 [info ]: Started loading project
+14:26:20.014565 [info ]: Loading profiles.yml
+14:26:20.025791 [info ]: Finished loading project [  0.01s]
+14:26:20.045388 [info ]: Cached model count updated: 1 models (estimate)
+14:26:20.045415 [info ]: Cached model count updated: 1 models (accurate)
+14:26:20.045443 [info ]: Started scheduling
+14:26:20.045487 [info ]: Finished scheduling [  0.00s]
+14:26:20.045501 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:20.089683 [info ]: Started building task graph
+14:26:20.089740 [info ]: Finished building task graph [  0.00s]
+14:26:20.126116 [info ]: Started rendering (1 nodes)
+14:26:20.126150 [info ]: Started model main.stg_tarifas_contrato
+14:26:20.126160 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:20.128031 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:26:20.128227 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:20.128264 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:20.128293 [info ]: Started analyzing (1 nodes)
+14:26:20.128301 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:20.129143 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:20.129155 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:20.129161 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:20.132030 [info ]: Started scheduling
+14:26:20.132075 [info ]: Finished scheduling [  0.00s]
+14:26:20.132264 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [118ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:26:20.132845 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:23.747795Z | 5857f4e0-680d-4cbe-82ac-92b9228bce7a ====================
+14:26:23.747907 [info ]: Started loading project
+14:26:23.749043 [info ]: Loading profiles.yml
+14:26:23.758633 [info ]: Started parsing (1 nodes)
+14:26:23.821730 [info ]: Finished loading project [  0.07s]
+14:26:23.822922 [debug]:    Started building model nodes
+14:26:23.822953 [debug]:   Finished [  0.00s] building model nodes
+14:26:23.823234 [debug]:    Started building model nodes
+14:26:23.823255 [debug]:   Finished [  0.00s] building model nodes
+14:26:23.823297 [debug]:    Started building model nodes
+14:26:23.823314 [debug]:   Finished [  0.00s] building model nodes
+14:26:23.823365 [debug]:    Started resolving data tests
+14:26:23.823392 [debug]:   Finished [  0.00s] resolving data tests
+14:26:23.823652 [debug]:    Started resolving data tests
+14:26:23.823679 [debug]:   Finished [  0.00s] resolving data tests
+14:26:23.823923 [debug]:    Started resolving data tests
+14:26:23.823962 [debug]:   Finished [  0.00s] resolving data tests
+14:26:23.826528 [debug]:    Started building model nodes
+14:26:23.826931 [debug]:   Finished [  0.00s] building model nodes
+14:26:23.827355 [debug]:    Started resolving data tests
+14:26:23.827383 [debug]:   Finished [  0.00s] resolving data tests
+14:26:23.827572 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.00s]
+14:26:23.828021 [debug]:    Started typechecking macros
+14:26:24.026082 [debug]: Ignoring unsupported LSP notification
+14:26:24.076890 [debug]:   Finished [  0.25s] typechecking macros
+14:26:24.077625 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:26:24.078826 [info ]: Finished parsing [  0.32s] (1 nodes, 0 skipped, 0 errors)
+14:26:24.081223 [info ]: Cached model count updated: 1 models (estimate)
+14:26:24.081255 [info ]: Cached model count updated: 1 models (accurate)
+14:26:24.081291 [info ]: Started scheduling
+14:26:24.081362 [info ]: Finished scheduling [  0.00s]
+14:26:24.081384 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:24.154938 [info ]: Started building task graph
+14:26:24.155018 [info ]: Finished building task graph [  0.00s]
+14:26:24.205493 [info ]: Started rendering (1 nodes)
+14:26:24.205536 [info ]: Started model main.stg_tarifas_contrato
+14:26:24.205549 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:24.210356 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:26:24.210640 [debug]: Finished rendering [  0.01s] model main.stg_tarifas_contrato [success]
+14:26:24.210682 [info ]: Finished rendering [  0.01s] (1 nodes, 0 skipped, 0 errors)
+14:26:24.210717 [info ]: Started analyzing (1 nodes)
+14:26:24.210732 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:24.211773 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:24.211803 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:24.211812 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.01s]
+14:26:24.215263 [info ]: Started scheduling
+14:26:24.215355 [info ]: Finished scheduling [  0.00s]
+14:26:24.215905 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [468ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:26:24.216018 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:25.805157Z | e536dcc6-60dd-40f3-ae88-98c8af0d1702 ====================
+14:26:25.805241 [info ]: Started loading project
+14:26:25.806377 [info ]: Loading profiles.yml
+14:26:25.815468 [info ]: Finished loading project [  0.01s]
+14:26:25.834889 [info ]: Cached model count updated: 1 models (estimate)
+14:26:25.834917 [info ]: Cached model count updated: 1 models (accurate)
+14:26:25.834945 [info ]: Started scheduling
+14:26:25.835005 [info ]: Finished scheduling [  0.00s]
+14:26:25.835024 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:25.878629 [info ]: Started building task graph
+14:26:25.878694 [info ]: Finished building task graph [  0.00s]
+14:26:25.918008 [info ]: Started rendering (1 nodes)
+14:26:25.918048 [info ]: Started model main.stg_tarifas_contrato
+14:26:25.918060 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:25.919762 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:26:25.920044 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:25.920070 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:25.920092 [info ]: Started analyzing (1 nodes)
+14:26:25.920097 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:25.920912 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:25.920926 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:25.920933 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:25.923862 [info ]: Started scheduling
+14:26:25.923903 [info ]: Finished scheduling [  0.00s]
+14:26:25.924005 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [118ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:26:25.924281 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:26.388675Z | 9318acbf-5ba4-4954-bc72-05eb86be31bc ====================
+14:26:26.388749 [info ]: Started loading project
+14:26:26.389377 [info ]: Loading profiles.yml
+14:26:26.394129 [info ]: Finished loading project [  0.01s]
+14:26:26.410540 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [21ms]
+14:26:26.410613 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:28.040737Z | f95b41b8-2612-4b41-b124-ccc99c17a6ba ====================
+14:26:28.040803 [info ]: Started loading project
+14:26:28.042231 [info ]: Loading profiles.yml
+14:26:28.050246 [info ]: Finished loading project [  0.01s]
+14:26:28.066829 [info ]: Cached model count updated: 1 models (estimate)
+14:26:28.066864 [info ]: Cached model count updated: 1 models (accurate)
+14:26:28.066901 [info ]: Started scheduling
+14:26:28.066952 [info ]: Finished scheduling [  0.00s]
+14:26:28.066972 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:28.120952 [info ]: Started building task graph
+14:26:28.121008 [info ]: Finished building task graph [  0.00s]
+14:26:28.157144 [info ]: Started rendering (1 nodes)
+14:26:28.157183 [info ]: Started model main.stg_tarifas_contrato
+14:26:28.157194 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:28.158809 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:26:28.159077 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:28.159104 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:28.159128 [info ]: Started analyzing (1 nodes)
+14:26:28.159135 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:28.160007 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:26:28.160027 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:26:28.160035 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:28.163107 [info ]: Started scheduling
+14:26:28.163152 [info ]: Finished scheduling [  0.00s]
+14:26:28.163238 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [122ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:26:28.163454 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:32.240657Z | 89bd02a9-ac6b-4e6f-b1ec-edf6037ae460 ====================
+14:26:32.240739 [info ]: Started loading project
+14:26:32.241642 [info ]: Loading profiles.yml
+14:26:32.254506 [info ]: Started parsing (1 nodes)
+14:26:32.322092 [info ]: Finished loading project [  0.08s]
+14:26:32.323932 [debug]:    Started building model nodes
+14:26:32.323938 [debug]:    Started building model nodes
+14:26:32.323945 [debug]:    Started building model nodes
+14:26:32.323975 [debug]:   Finished [  0.00s] building model nodes
+14:26:32.324001 [debug]:   Finished [  0.00s] building model nodes
+14:26:32.324011 [debug]:   Finished [  0.00s] building model nodes
+14:26:32.324542 [debug]:    Started resolving data tests
+14:26:32.324593 [debug]:   Finished [  0.00s] resolving data tests
+14:26:32.324591 [debug]:    Started resolving data tests
+14:26:32.324622 [debug]:   Finished [  0.00s] resolving data tests
+14:26:32.324732 [debug]:    Started resolving data tests
+14:26:32.324782 [debug]:   Finished [  0.00s] resolving data tests
+14:26:32.326633 [debug]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:32.326703 [debug]:    Started building model nodes
+14:26:32.327170 [debug]:   Finished [  0.00s] building model nodes
+14:26:32.327685 [debug]:    Started resolving data tests
+14:26:32.327718 [debug]:   Finished [  0.00s] resolving data tests
+14:26:32.328011 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.00s]
+14:26:32.328399 [debug]:    Started typechecking macros
+14:26:32.475889 [debug]:   Finished [  0.15s] typechecking macros
+14:26:32.476591 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+14:26:32.477489 [info ]: Finished parsing [  0.22s] (1 nodes, 0 skipped, 0 errors)
+14:26:32.479390 [info ]: Cached model count updated: 1 models (estimate)
+14:26:32.479409 [info ]: Cached model count updated: 1 models (accurate)
+14:26:32.479438 [info ]: Started scheduling
+14:26:32.479491 [info ]: Finished scheduling [  0.00s]
+14:26:32.479507 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:32.523056 [info ]: Started building task graph
+14:26:32.523113 [info ]: Finished building task graph [  0.00s]
+14:26:32.560741 [info ]: Started rendering (1 nodes)
+14:26:32.560780 [info ]: Started model main.stg_tarifas_contrato
+14:26:32.560790 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:32.562276 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:32.562358 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:26:32.562378 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:26:32.562410 [info ]: Started analyzing (1 nodes)
+14:26:32.562417 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:32.562430 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:26:32.562435 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:26:32.562441 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:32.566495 [info ]: Started scheduling
+14:26:32.566571 [info ]: Finished scheduling [  0.00s]
+14:26:32.567151 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning and 1 error for target 'dev' [326ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:26:32.567239 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:34.175577Z | 9f208138-04cc-4d73-aa1d-99f97df93d6b ====================
+14:26:34.175694 [info ]: Started loading project
+14:26:34.177594 [info ]: Loading profiles.yml
+14:26:34.190007 [info ]: Finished loading project [  0.01s]
+14:26:34.206923 [info ]: Cached model count updated: 1 models (estimate)
+14:26:34.206952 [info ]: Cached model count updated: 1 models (accurate)
+14:26:34.206980 [info ]: Started scheduling
+14:26:34.207024 [info ]: Finished scheduling [  0.00s]
+14:26:34.207039 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:34.250196 [info ]: Started building task graph
+14:26:34.250252 [info ]: Finished building task graph [  0.00s]
+14:26:34.283885 [info ]: Started rendering (1 nodes)
+14:26:34.283924 [info ]: Started model main.stg_tarifas_contrato
+14:26:34.283936 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:34.285591 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:34.285676 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:26:34.285696 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:26:34.285726 [info ]: Started analyzing (1 nodes)
+14:26:34.285732 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:34.285745 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:26:34.285749 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:26:34.285755 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:34.288835 [info ]: Started scheduling
+14:26:34.288884 [info ]: Finished scheduling [  0.00s]
+14:26:34.288991 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'dev' [113ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:26:34.289230 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:34.607163Z | 86972b8e-be00-4a06-ae1a-335aa6de41b3 ====================
+14:26:34.607242 [info ]: Started loading project
+14:26:34.607994 [info ]: Loading profiles.yml
+14:26:34.614235 [info ]: Finished loading project [  0.01s]
+14:26:34.644256 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [37ms]
+14:26:34.644389 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:26:36.822498Z | 4edf2d75-c65b-4c0b-82c5-4a418e8dd392 ====================
+14:26:36.822593 [info ]: Started loading project
+14:26:36.823600 [info ]: Loading profiles.yml
+14:26:36.837506 [info ]: Finished loading project [  0.01s]
+14:26:36.868699 [info ]: Cached model count updated: 1 models (estimate)
+14:26:36.868740 [info ]: Cached model count updated: 1 models (accurate)
+14:26:36.868785 [info ]: Started scheduling
+14:26:36.868849 [info ]: Finished scheduling [  0.00s]
+14:26:36.868877 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:26:36.969183 [info ]: Started building task graph
+14:26:36.969281 [info ]: Finished building task graph [  0.00s]
+14:26:37.044770 [info ]: Started rendering (1 nodes)
+14:26:37.044809 [info ]: Started model main.stg_tarifas_contrato
+14:26:37.044821 [debug]: Started rendering model main.stg_tarifas_contrato
+14:26:37.046355 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:26:37.046432 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:26:37.046458 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:26:37.046489 [info ]: Started analyzing (1 nodes)
+14:26:37.046498 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:26:37.046514 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:26:37.046520 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:26:37.046526 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:26:37.050173 [info ]: Started scheduling
+14:26:37.050245 [info ]: Finished scheduling [  0.00s]
+14:26:37.050376 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'dev' [227ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:26:37.050837 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:29:08.193721Z | 4b2ae184-7db2-4095-b54a-a2f37c1aca9d ====================
+14:29:08.193806 [info ]: Started loading project
+14:29:08.194459 [info ]: Loading profiles.yml
+14:29:08.200502 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-29T14:29:08.201983Z | 63e4388e-b033-46f6-b178-fdb7866493dd ====================
+14:29:08.202044 [info ]: Started loading project
+14:29:08.202668 [info ]: Loading profiles.yml
+14:29:08.218413 [info ]: Loading packages.yml
+14:29:08.219679 [debug]:    Started loading packages
+14:29:08.227089 [debug]:     Loaded [  0.01s] packages
+14:29:08.227687 [info ]: Finished loading project [  0.03s]
+14:29:08.227852 [info ]: Started parsing (2 nodes)
+14:29:08.282199 [debug]:    Started building model nodes
+14:29:08.282287 [debug]:   Finished [  0.00s] building model nodes
+14:29:08.282784 [debug]:    Started building model nodes
+14:29:08.282782 [debug]:    Started building model nodes
+14:29:08.282827 [debug]:   Finished [  0.00s] building model nodes
+14:29:08.282846 [debug]:   Finished [  0.00s] building model nodes
+14:29:08.283003 [debug]:    Started resolving data tests
+14:29:08.283043 [debug]:   Finished [  0.00s] resolving data tests
+14:29:08.283557 [debug]:    Started resolving data tests
+14:29:08.283605 [debug]:   Finished [  0.00s] resolving data tests
+14:29:08.283612 [debug]:    Started resolving data tests
+14:29:08.283640 [debug]:   Finished [  0.00s] resolving data tests
+14:29:08.284968 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:29:08.286913 [debug]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:29:08.286992 [debug]:    Started building model nodes
+14:29:08.287429 [debug]:   Finished [  0.00s] building model nodes
+14:29:08.287854 [debug]:    Started resolving data tests
+14:29:08.287882 [debug]:   Finished [  0.00s] resolving data tests
+14:29:08.288076 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.00s]
+14:29:08.288585 [debug]:    Started typechecking macros
+14:29:08.466275 [debug]:   Finished [  0.18s] typechecking macros
+14:29:08.468129 [info ]: Finished parsing [  0.24s] (2 nodes, 0 skipped, 0 errors)
+14:29:08.468590 [info ]: Cached model count updated: 1 models (estimate)
+14:29:08.468608 [info ]: Cached model count updated: 1 models (accurate)
+14:29:08.468635 [info ]: Started scheduling
+14:29:08.468667 [info ]: Finished scheduling [  0.00s]
+14:29:08.468678 [debug]: Compilation - 0 nodes selected: {}
+14:29:08.468700 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:29:08.468716 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:29:08.468775 [info ]: Started scheduling
+14:29:08.468801 [info ]: Finished scheduling [  0.00s]
+14:29:08.469003 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "tarifas", schema: "raw", table: "tarifas_contrato" }) and interval: None
+14:29:08.513430 [info ]: Started building task graph
+14:29:08.513470 [info ]: Finished building task graph [  0.00s]
+14:29:08.556172 [info ]: Started scheduling
+14:29:08.556230 [info ]: Finished scheduling [  0.00s]
+14:29:08.556352 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [354ms]
+14:29:08.556405 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [362ms]
+14:29:08.558136 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:29:10.286502Z | c853ee2e-6069-4ca2-b46f-87550171f37e ====================
+14:29:10.286573 [info ]: Started loading project
+14:29:10.287233 [info ]: Loading profiles.yml
+14:29:10.293306 [info ]: Finished loading project [  0.01s]
+14:29:10.328715 [info ]: Cached model count updated: 1 models (estimate)
+14:29:10.328744 [info ]: Cached model count updated: 1 models (accurate)
+14:29:10.328775 [info ]: Started scheduling
+14:29:10.328825 [info ]: Finished scheduling [  0.00s]
+14:29:10.328839 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:29:10.387563 [info ]: Started building task graph
+14:29:10.387620 [info ]: Finished building task graph [  0.00s]
+14:29:10.425903 [info ]: Started rendering (1 nodes)
+14:29:10.425940 [info ]: Started model main.stg_tarifas_contrato
+14:29:10.425951 [debug]: Started rendering model main.stg_tarifas_contrato
+14:29:10.427618 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:29:10.427690 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:29:10.427709 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:29:10.427737 [info ]: Started analyzing (1 nodes)
+14:29:10.427744 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:29:10.427758 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:29:10.427765 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:29:10.427771 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:29:10.433609 [info ]: Started scheduling
+14:29:10.433694 [info ]: Finished scheduling [  0.00s]
+14:29:10.433848 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'dev' [147ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:29:10.434174 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:29:11.491476Z | 58ceca43-05f1-403b-9465-1e704ecb7c09 ====================
+14:29:11.491549 [info ]: Started loading project
+14:29:11.492170 [info ]: Loading profiles.yml
+14:29:11.495999 [info ]: Finished loading project [  0.00s]
+14:29:11.514976 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [23ms]
+14:29:11.515053 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:29:13.185548Z | f7cf2dcc-68e9-482a-9d39-232b11b2490b ====================
+14:29:13.185761 [info ]: Started loading project
+14:29:13.188983 [info ]: Loading profiles.yml
+14:29:13.196407 [info ]: Finished loading project [  0.01s]
+14:29:13.214499 [info ]: Cached model count updated: 1 models (estimate)
+14:29:13.214526 [info ]: Cached model count updated: 1 models (accurate)
+14:29:13.214555 [info ]: Started scheduling
+14:29:13.214598 [info ]: Finished scheduling [  0.00s]
+14:29:13.214618 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:29:13.260569 [info ]: Started building task graph
+14:29:13.260626 [info ]: Finished building task graph [  0.00s]
+14:29:13.296516 [info ]: Started rendering (1 nodes)
+14:29:13.296572 [info ]: Started model main.stg_tarifas_contrato
+14:29:13.296583 [debug]: Started rendering model main.stg_tarifas_contrato
+14:29:13.298460 [error]: [JinjaError (dbt1501)]: Failed to render SQL unknown function: In dispatch: No macro named 'generate_surrogate_key' found within namespace: 'dbt_utils'
+    Searched for: 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.duckdb__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.default__generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key', 'tarifas_scd2.generate_surrogate_key'
+(in models/staging/stg_tarifas_contrato.sql:15:9)
+(in dbt_packages\dbt_utils\macros\sql\generate_surrogate_key.sql:2:31)
+  --> models/staging/stg_tarifas_contrato.sql:15:9
+14:29:13.298584 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [error]
+14:29:13.298610 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+14:29:13.298647 [info ]: Started analyzing (1 nodes)
+14:29:13.298662 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:29:13.298681 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [skipped]
+14:29:13.298689 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+14:29:13.298697 [info ]:     Failed model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:29:13.302251 [info ]: Started scheduling
+14:29:13.302312 [info ]: Finished scheduling [  0.00s]
+14:29:13.302441 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'dev' [116ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+14:29:13.302864 [info ]: Cached model count updated: 1 models (accurate)
