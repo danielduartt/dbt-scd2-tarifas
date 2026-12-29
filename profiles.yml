@@ -1,0 +1,7 @@
+tarifas_scd2:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: tarifas.duckdb
+      threads: 4

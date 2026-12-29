@@ -1,0 +1,203 @@
+[0m10:43:37.498966 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBDD407B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBD9790BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBDB915310>]}
+
+
+============================== 10:43:37.515690 | ee067cf7-9a3d-4a10-a759-e887c9ce6ed4 ==============================
+[0m10:43:37.515690 [info ] [MainThread]: Running with dbt=1.12.8
+[0m10:43:37.518574 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\D80265922\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init tarifas_scd2 --skip-profile-setup', 'log_path': 'logs'}
+[0m10:43:38.258365 [debug] [MainThread]: Starter project path: C:\Projetos\Codes\ufma\dbt-scd2-tarifas\.venv\Lib\site-packages\dbt\include\starter_project
+[0m10:43:38.359444 [info ] [MainThread]: Your new dbt project "tarifas_scd2" was created!
+Initialized new project in C:\Projetos\Codes\ufma\dbt-scd2-tarifas\tarifas_scd2\tarifas_scd2
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:43:38.359444 [debug] [MainThread]: Command `dbt init` succeeded at 10:43:38.359444 after 1.19 seconds
+[0m10:43:38.359444 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBDD4CE0C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBDAD4C5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBDAD4C5F0>]}
+[0m10:43:38.359444 [debug] [MainThread]: Flushing usage events
+[0m10:43:39.218190 [debug] [MainThread]: An error was encountered while trying to flush usage events
+==================== 2026-12-29T13:46:42.197975Z | 01a2c20d-9e86-7cc1-8fd8-96899d0764ca ====================
+13:47:03.679097 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [21.5s]
+[0m10:56:13.049795 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195EBCA32C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195EBCA0DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195EBCA1850>]}
+
+
+============================== 10:56:13.054223 | 6bfd768a-14b8-45c1-be77-2e7a32b4cce9 ==============================
+[0m10:56:13.054223 [info ] [MainThread]: Running with dbt=1.12.8
+[0m10:56:13.054223 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas\\logs'}
+[0m10:56:13.150406 [info ] [MainThread]: dbt version: 1.12.8
+[0m10:56:13.150406 [info ] [MainThread]: python version: 3.12.9
+[0m10:56:13.150406 [info ] [MainThread]: python path: C:\Projetos\Codes\ufma\dbt-scd2-tarifas\.venv\Scripts\python.exe
+[0m10:56:13.150406 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m10:56:13.394264 [info ] [MainThread]: Using profiles dir at C:\Projetos\Codes\ufma\dbt-scd2-tarifas
+[0m10:56:13.394264 [info ] [MainThread]: Using profiles.yml file at C:\Projetos\Codes\ufma\dbt-scd2-tarifas\profiles.yml
+[0m10:56:13.394264 [info ] [MainThread]: Using dbt_project.yml file at C:\Projetos\Codes\ufma\dbt-scd2-tarifas\dbt_project.yml
+[0m10:56:13.419170 [info ] [MainThread]: adapter type: duckdb
+[0m10:56:13.419170 [info ] [MainThread]: adapter version: 1.12.0
+[0m10:56:13.512171 [info ] [MainThread]: Configuration:
+[0m10:56:13.512171 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:56:13.512171 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:56:13.514702 [info ] [MainThread]: Required dependencies:
+[0m10:56:13.514702 [debug] [MainThread]: Executing "git --help"
+[0m10:56:13.618194 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:56:13.618194 [debug] [MainThread]: STDERR: "b''"
+[0m10:56:13.618194 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:56:13.618194 [info ] [MainThread]: Connection:
+[0m10:56:13.618194 [info ] [MainThread]:   database: tarifas
+[0m10:56:13.618194 [info ] [MainThread]:   schema: main
+[0m10:56:13.618194 [info ] [MainThread]:   path: tarifas.duckdb
+[0m10:56:13.618194 [info ] [MainThread]:   config_options: None
+[0m10:56:13.618194 [info ] [MainThread]:   extensions: None
+[0m10:56:13.618194 [info ] [MainThread]:   extension_repositories: None
+[0m10:56:13.618194 [info ] [MainThread]:   settings: {}
+[0m10:56:13.618194 [info ] [MainThread]:   external_root: .
+[0m10:56:13.618194 [info ] [MainThread]:   use_credential_provider: None
+[0m10:56:13.618194 [info ] [MainThread]:   attach: None
+[0m10:56:13.623696 [info ] [MainThread]:   filesystems: None
+[0m10:56:13.623696 [info ] [MainThread]:   plugins: None
+[0m10:56:13.623696 [info ] [MainThread]:   disable_transactions: False
+[0m10:56:13.623696 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m10:56:13.877663 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m10:56:18.047743 [debug] [MainThread]: Using duckdb connection "debug"
+[0m10:56:18.048743 [debug] [MainThread]: On debug: select 1 as id
+[0m10:56:18.048743 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:56:18.457065 [debug] [MainThread]: SQL status: OK in 0.408 seconds
+[0m10:56:18.460588 [debug] [MainThread]: On debug: Close
+[0m10:56:18.464395 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:56:18.464395 [info ] [MainThread]: [32mAll checks passed![0m
+[0m10:56:18.470980 [debug] [MainThread]: Command `dbt debug` succeeded at 10:56:18.470980 after 5.75 seconds
+[0m10:56:18.471992 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:56:18.545344 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195EE855E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195EBEC3680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195EB872C60>]}
+[0m10:56:18.545344 [debug] [MainThread]: Flushing usage events
+[0m10:56:19.560816 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:57:20.170479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F11CAD20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F2B73F20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F11CAC30>]}
+
+
+============================== 10:57:20.170479 | 962d9854-ee87-4cb7-afce-18bc29aaab60 ==============================
+[0m10:57:20.170479 [info ] [MainThread]: Running with dbt=1.12.8
+[0m10:57:20.170479 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas\\logs'}
+[0m10:57:20.211550 [info ] [MainThread]: dbt version: 1.12.8
+[0m10:57:20.211550 [info ] [MainThread]: python version: 3.12.9
+[0m10:57:20.211550 [info ] [MainThread]: python path: C:\Projetos\Codes\ufma\dbt-scd2-tarifas\.venv\Scripts\python.exe
+[0m10:57:20.211550 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m10:57:20.391541 [info ] [MainThread]: Using profiles dir at C:\Projetos\Codes\ufma\dbt-scd2-tarifas
+[0m10:57:20.393553 [info ] [MainThread]: Using profiles.yml file at C:\Projetos\Codes\ufma\dbt-scd2-tarifas\profiles.yml
+[0m10:57:20.393553 [info ] [MainThread]: Using dbt_project.yml file at C:\Projetos\Codes\ufma\dbt-scd2-tarifas\dbt_project.yml
+[0m10:57:20.414430 [info ] [MainThread]: adapter type: duckdb
+[0m10:57:20.419101 [info ] [MainThread]: adapter version: 1.12.0
+[0m10:57:20.534936 [info ] [MainThread]: Configuration:
+[0m10:57:20.534936 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:57:20.534936 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:57:20.534936 [info ] [MainThread]: Required dependencies:
+[0m10:57:20.534936 [debug] [MainThread]: Executing "git --help"
+[0m10:57:20.666070 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:57:20.666070 [debug] [MainThread]: STDERR: "b''"
+[0m10:57:20.666070 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:57:20.666070 [info ] [MainThread]: Connection:
+[0m10:57:20.666070 [info ] [MainThread]:   database: tarifas
+[0m10:57:20.666070 [info ] [MainThread]:   schema: main
+[0m10:57:20.666070 [info ] [MainThread]:   path: data/tarifas.duckdb
+[0m10:57:20.666070 [info ] [MainThread]:   config_options: None
+[0m10:57:20.666070 [info ] [MainThread]:   extensions: None
+[0m10:57:20.666070 [info ] [MainThread]:   extension_repositories: None
+[0m10:57:20.666070 [info ] [MainThread]:   settings: {}
+[0m10:57:20.666070 [info ] [MainThread]:   external_root: .
+[0m10:57:20.666070 [info ] [MainThread]:   use_credential_provider: None
+[0m10:57:20.666070 [info ] [MainThread]:   attach: None
+[0m10:57:20.666070 [info ] [MainThread]:   filesystems: None
+[0m10:57:20.666070 [info ] [MainThread]:   plugins: None
+[0m10:57:20.666070 [info ] [MainThread]:   disable_transactions: False
+[0m10:57:20.666070 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m10:57:20.880464 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m10:57:20.990606 [debug] [MainThread]: Using duckdb connection "debug"
+[0m10:57:20.990606 [debug] [MainThread]: On debug: select 1 as id
+[0m10:57:20.990606 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:57:21.038025 [debug] [MainThread]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Projetos\Codes\ufma\dbt-scd2-tarifas\data\tarifas.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m10:57:21.038025 [debug] [MainThread]: DuckDB adapter: Error running SQL: select 1 as id
+[0m10:57:21.038025 [debug] [MainThread]: DuckDB adapter: Rolling back transaction.
+[0m10:57:21.048273 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:57:21.054137 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:57:21.054137 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:57:21.054137 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >IO Error: Cannot open file "C:\Projetos\Codes\ufma\dbt-scd2-tarifas\data\tarifas.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:57:21.054137 [debug] [MainThread]: Command `dbt debug` failed at 10:57:21.054137 after 1.15 seconds
+[0m10:57:21.054137 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:57:21.054137 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F11CAD20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F0B4B1A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213F2C2CEC0>]}
+[0m10:57:21.054137 [debug] [MainThread]: Flushing usage events
+[0m10:57:21.975699 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:57:48.814041 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDFFD3D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDE0CAF60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDE31FCE0>]}
+
+
+============================== 10:57:48.823382 | 9978bac1-becb-45d0-a61c-70a4c762e713 ==============================
+[0m10:57:48.823382 [info ] [MainThread]: Running with dbt=1.12.8
+[0m10:57:48.823382 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Projetos\\Codes\\ufma\\dbt-scd2-tarifas\\logs'}
+[0m10:57:48.875531 [info ] [MainThread]: dbt version: 1.12.8
+[0m10:57:48.875531 [info ] [MainThread]: python version: 3.12.9
+[0m10:57:48.875531 [info ] [MainThread]: python path: C:\Projetos\Codes\ufma\dbt-scd2-tarifas\.venv\Scripts\python.exe
+[0m10:57:48.875531 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m10:57:49.027161 [info ] [MainThread]: Using profiles dir at C:\Projetos\Codes\ufma\dbt-scd2-tarifas
+[0m10:57:49.027161 [info ] [MainThread]: Using profiles.yml file at C:\Projetos\Codes\ufma\dbt-scd2-tarifas\profiles.yml
+[0m10:57:49.027161 [info ] [MainThread]: Using dbt_project.yml file at C:\Projetos\Codes\ufma\dbt-scd2-tarifas\dbt_project.yml
+[0m10:57:49.044142 [info ] [MainThread]: adapter type: duckdb
+[0m10:57:49.044142 [info ] [MainThread]: adapter version: 1.12.0
+[0m10:57:49.131863 [info ] [MainThread]: Configuration:
+[0m10:57:49.131863 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:57:49.131863 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:57:49.131863 [info ] [MainThread]: Required dependencies:
+[0m10:57:49.131863 [debug] [MainThread]: Executing "git --help"
+[0m10:57:49.215378 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:57:49.215378 [debug] [MainThread]: STDERR: "b''"
+[0m10:57:49.215378 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:57:49.215378 [info ] [MainThread]: Connection:
+[0m10:57:49.226499 [info ] [MainThread]:   database: tarifas
+[0m10:57:49.226499 [info ] [MainThread]:   schema: main
+[0m10:57:49.226499 [info ] [MainThread]:   path: tarifas.duckdb
+[0m10:57:49.226499 [info ] [MainThread]:   config_options: None
+[0m10:57:49.226499 [info ] [MainThread]:   extensions: None
+[0m10:57:49.226499 [info ] [MainThread]:   extension_repositories: None
+[0m10:57:49.226499 [info ] [MainThread]:   settings: {}
+[0m10:57:49.228518 [info ] [MainThread]:   external_root: .
+[0m10:57:49.228518 [info ] [MainThread]:   use_credential_provider: None
+[0m10:57:49.228518 [info ] [MainThread]:   attach: None
+[0m10:57:49.228518 [info ] [MainThread]:   filesystems: None
+[0m10:57:49.228518 [info ] [MainThread]:   plugins: None
+[0m10:57:49.228518 [info ] [MainThread]:   disable_transactions: False
+[0m10:57:49.230284 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m10:57:49.446735 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m10:57:49.541471 [debug] [MainThread]: Using duckdb connection "debug"
+[0m10:57:49.541471 [debug] [MainThread]: On debug: select 1 as id
+[0m10:57:49.541471 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:57:49.583309 [debug] [MainThread]: SQL status: OK in 0.037 seconds
+[0m10:57:49.588459 [debug] [MainThread]: On debug: Close
+[0m10:57:49.588459 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:57:49.588459 [info ] [MainThread]: [32mAll checks passed![0m
+[0m10:57:49.588459 [debug] [MainThread]: Command `dbt debug` succeeded at 10:57:49.588459 after 1.00 seconds
+[0m10:57:49.588459 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:57:49.588459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDFFD3D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EE0B78CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023EDD43BD10>]}
+[0m10:57:49.588459 [debug] [MainThread]: Flushing usage events
+[0m10:57:50.332364 [debug] [MainThread]: An error was encountered while trying to flush usage events

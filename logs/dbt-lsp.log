@@ -1,0 +1,231 @@
+==================== 2026-12-29T13:46:33.473109Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-29T13:46:33.474084Z | 51f6baaa-cace-4e8e-94cc-4d827f00b72d ====================
+13:46:33.474230 [info ]: Starting dbt LSP server
+13:46:33.474373 [info ]: Connecting to LSP client on port 8000
+13:46:33.484791 [info ]: Successfully connected to LSP client
+13:46:33.484857 [info ]: Creating LSP service...
+13:46:33.556518 [info ]: Creating LSP server...
+13:46:33.556564 [info ]: Starting LSP server...
+13:46:43.513517 [info ]: Loading ~/.dbt/profiles.yml
+13:54:55.133912 [info ]: Loading ~/.dbt/profiles.yml
+13:54:59.521870 [info ]: Loading ~/.dbt/profiles.yml
+13:55:02.904407 [info ]: Loading ~/.dbt/profiles.yml
+13:55:12.990169 [info ]: Loading profiles.yml
+==================== 2026-12-29T13:55:13.357178Z | b05fd1ef-ee88-49f0-bcea-e57b34589bdf ====================
+13:55:13.377989 [info ]: Started loading project
+13:55:13.396964 [info ]: Loading profiles.yml
+13:55:13.406326 [info ]: Finished loading project [  0.03s]
+13:55:13.408849 [error]: [IoError (dbt1001)]: Profile 'tarifas_scd2' not found in profiles.yml
+  --> dbt_project.yml:9:10
+13:55:13.416459 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error [59ms]
+13:55:19.343814 [info ]: Loading profiles.yml
+==================== 2026-12-29T13:55:39.912476Z | a4e9aa3f-fc9c-4287-b43a-9c6811d7ffcb ====================
+13:55:39.912609 [info ]: Started loading project
+13:55:39.913298 [info ]: Loading profiles.yml
+13:55:39.913862 [info ]: Finished loading project [  0.00s]
+13:55:39.914053 [error]: [IoError (dbt1001)]: Profile 'tarifas_scd2' not found in profiles.yml
+  --> dbt_project.yml:5:10
+13:55:39.914182 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error [1ms]
+==================== 2026-12-29T13:55:45.941558Z | f68b95c6-8e72-4df8-8455-d7eb72f55bbe ====================
+13:55:45.941656 [info ]: Started loading project
+13:55:45.942247 [info ]: Loading profiles.yml
+13:55:46.126275 [debug]:    Started loading packages
+13:55:46.179104 [debug]:     Loaded [  0.05s] packages
+13:55:46.204946 [info ]: Finished loading project [  0.26s]
+13:55:46.220011 [info ]: Started parsing
+13:55:46.342441 [debug]:    Started building model nodes
+13:55:46.342441 [debug]:    Started building model nodes
+13:55:46.342441 [debug]:    Started building model nodes
+13:55:46.344041 [debug]:   Finished [  0.00s] building model nodes
+13:55:46.344045 [debug]:   Finished [  0.00s] building model nodes
+13:55:46.344042 [debug]:   Finished [  0.00s] building model nodes
+13:55:46.351282 [debug]:    Started resolving data tests
+13:55:46.351282 [debug]:    Started resolving data tests
+13:55:46.351282 [debug]:    Started resolving data tests
+13:55:46.352885 [debug]:   Finished [  0.00s] resolving data tests
+13:55:46.352885 [debug]:   Finished [  0.00s] resolving data tests
+13:55:46.352885 [debug]:   Finished [  0.00s] resolving data tests
+13:55:46.359805 [debug]:    Started typechecking macros
+13:55:46.373121 [info ]: Loading profiles.yml
+13:55:46.560096 [debug]:   Finished [  0.20s] typechecking macros
+13:55:46.577534 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+13:55:46.581111 [info ]: Finished parsing [  0.36s]
+13:55:46.589501 [info ]: Cached model count updated: 0 models (estimate)
+13:55:46.589533 [info ]: Cached model count updated: 0 models (accurate)
+13:55:46.592605 [info ]: Started scheduling
+13:55:46.599373 [info ]: Finished scheduling [  0.01s]
+13:55:46.599909 [debug]: Compilation - 0 nodes selected: {}
+13:55:46.603294 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+13:55:46.603407 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+13:55:46.605028 [info ]: Started scheduling
+13:55:46.605066 [info ]: Finished scheduling [  0.00s]
+13:55:46.629905 [info ]: Started building task graph
+13:55:46.633566 [info ]: Finished building task graph [  0.00s]
+13:55:46.853790 [info ]: Started scheduling
+13:55:46.853877 [info ]: Finished scheduling [  0.00s]
+13:55:46.855069 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [913ms]
+13:55:46.855143 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T13:55:48.542737Z | dd02ca0b-7169-4fd8-b693-b0d524096893 ====================
+13:55:48.542807 [info ]: Started loading project
+13:55:48.543574 [info ]: Loading profiles.yml
+13:55:48.574946 [info ]: Finished loading project [  0.03s]
+13:55:48.600875 [info ]: Cached model count updated: 0 models (estimate)
+13:55:48.600902 [info ]: Cached model count updated: 0 models (accurate)
+13:55:48.600925 [info ]: Started scheduling
+13:55:48.600954 [info ]: Finished scheduling [  0.00s]
+13:55:48.600968 [debug]: Compilation - 0 nodes selected: {}
+13:55:48.604499 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+13:55:48.607735 [info ]: Started building task graph
+13:55:48.607776 [info ]: Finished building task graph [  0.00s]
+13:55:48.651443 [info ]: Started scheduling
+13:55:48.651525 [info ]: Finished scheduling [  0.00s]
+13:55:48.651628 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [108ms]
+13:55:48.651799 [info ]: Cached model count updated: 0 models (accurate)
+13:57:07.308663 [debug]: Ignoring unsupported LSP notification
+13:57:07.308915 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-29T13:57:08.501570Z | 996a1bc1-08a1-4ac3-bf41-eb7b22314f13 ====================
+13:57:08.501640 [info ]: Started loading project
+13:57:08.502433 [info ]: Loading profiles.yml
+13:57:08.511753 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-29T13:57:08.513507Z | 81210df0-c706-41bd-a7bf-9d9af652cede ====================
+13:57:08.513550 [info ]: Started loading project
+13:57:08.514183 [info ]: Loading profiles.yml
+13:57:08.525969 [debug]:    Started loading packages
+13:57:08.527866 [debug]:     Loaded [  0.00s] packages
+13:57:08.528486 [info ]: Finished loading project [  0.01s]
+13:57:08.529565 [info ]: Started parsing
+13:57:08.572939 [debug]:    Started building model nodes
+13:57:08.572997 [debug]:   Finished [  0.00s] building model nodes
+13:57:08.573664 [debug]:    Started building model nodes
+13:57:08.573699 [debug]:    Started building model nodes
+13:57:08.573723 [debug]:   Finished [  0.00s] building model nodes
+13:57:08.573729 [debug]:   Finished [  0.00s] building model nodes
+13:57:08.574021 [debug]:    Started resolving data tests
+13:57:08.574085 [debug]:   Finished [  0.00s] resolving data tests
+13:57:08.575194 [debug]:    Started resolving data tests
+13:57:08.575298 [debug]:   Finished [  0.00s] resolving data tests
+13:57:08.575333 [debug]:    Started resolving data tests
+13:57:08.575399 [debug]:   Finished [  0.00s] resolving data tests
+13:57:08.577930 [debug]:    Started typechecking macros
+13:57:08.714764 [debug]:   Finished [  0.14s] typechecking macros
+13:57:08.715227 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+13:57:08.716068 [info ]: Finished parsing [  0.19s]
+13:57:08.716343 [info ]: Cached model count updated: 0 models (estimate)
+13:57:08.716358 [info ]: Cached model count updated: 0 models (accurate)
+13:57:08.716382 [info ]: Started scheduling
+13:57:08.716413 [info ]: Finished scheduling [  0.00s]
+13:57:08.716428 [debug]: Compilation - 0 nodes selected: {}
+13:57:08.716449 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+13:57:08.716466 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+13:57:08.716556 [info ]: Started scheduling
+13:57:08.716574 [info ]: Finished scheduling [  0.00s]
+13:57:08.717650 [info ]: Started building task graph
+13:57:08.717690 [info ]: Finished building task graph [  0.00s]
+13:57:08.755552 [info ]: Started scheduling
+13:57:08.755601 [info ]: Finished scheduling [  0.00s]
+13:57:08.755709 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [242ms]
+13:57:08.755773 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [254ms]
+13:57:08.778420 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T13:57:10.443510Z | 22d53dc8-0e20-43ba-b813-71447ee908eb ====================
+13:57:10.443732 [info ]: Started loading project
+13:57:10.446358 [info ]: Loading profiles.yml
+13:57:10.460877 [info ]: Finished loading project [  0.02s]
+13:57:10.484379 [info ]: Cached model count updated: 0 models (estimate)
+13:57:10.484414 [info ]: Cached model count updated: 0 models (accurate)
+13:57:10.484446 [info ]: Started scheduling
+13:57:10.484485 [info ]: Finished scheduling [  0.00s]
+13:57:10.484512 [debug]: Compilation - 0 nodes selected: {}
+13:57:10.484540 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+13:57:10.485849 [info ]: Started building task graph
+13:57:10.485881 [info ]: Finished building task graph [  0.00s]
+13:57:10.525578 [info ]: Started scheduling
+13:57:10.525629 [info ]: Finished scheduling [  0.00s]
+13:57:10.525688 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [82ms]
+13:57:10.525781 [info ]: Cached model count updated: 0 models (accurate)
+13:57:15.157953 [info ]: Loading profiles.yml
+==================== 2026-12-29T13:57:41.118559Z | 8687a228-c9d7-46a0-b584-1376ca8dde12 ====================
+13:57:41.118641 [info ]: Started loading project
+13:57:41.119199 [info ]: Loading profiles.yml
+13:57:41.122877 [info ]: Finished loading project [  0.00s]
+==================== 2026-12-29T13:57:41.124180Z | 4f9c7aa8-8b2a-4b48-9b3f-38a3863493b0 ====================
+13:57:41.124218 [info ]: Started loading project
+13:57:41.124724 [info ]: Loading profiles.yml
+13:57:41.132817 [debug]:    Started loading packages
+13:57:41.135596 [debug]:     Loaded [  0.00s] packages
+13:57:41.136285 [info ]: Finished loading project [  0.01s]
+13:57:41.136440 [info ]: Started parsing
+13:57:41.164112 [debug]:    Started building model nodes
+13:57:41.164125 [debug]:    Started building model nodes
+13:57:41.164154 [debug]:   Finished [  0.00s] building model nodes
+13:57:41.164155 [debug]:   Finished [  0.00s] building model nodes
+13:57:41.164294 [debug]:    Started building model nodes
+13:57:41.164320 [debug]:   Finished [  0.00s] building model nodes
+13:57:41.164630 [debug]:    Started resolving data tests
+13:57:41.164665 [debug]:   Finished [  0.00s] resolving data tests
+13:57:41.164709 [debug]:    Started resolving data tests
+13:57:41.164749 [debug]:   Finished [  0.00s] resolving data tests
+13:57:41.165045 [debug]:    Started resolving data tests
+13:57:41.165081 [debug]:   Finished [  0.00s] resolving data tests
+13:57:41.165958 [debug]:    Started typechecking macros
+13:57:41.285626 [debug]:   Finished [  0.12s] typechecking macros
+13:57:41.286205 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.tarifas_scd2.example
+13:57:41.287140 [info ]: Finished parsing [  0.15s]
+13:57:41.287518 [info ]: Cached model count updated: 0 models (estimate)
+13:57:41.287537 [info ]: Cached model count updated: 0 models (accurate)
+13:57:41.287558 [info ]: Started scheduling
+13:57:41.287582 [info ]: Finished scheduling [  0.00s]
+13:57:41.287593 [debug]: Compilation - 0 nodes selected: {}
+13:57:41.287609 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+13:57:41.287626 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+13:57:41.287711 [info ]: Started scheduling
+13:57:41.287722 [info ]: Finished scheduling [  0.00s]
+13:57:41.288680 [info ]: Started building task graph
+13:57:41.288705 [info ]: Finished building task graph [  0.00s]
+13:57:41.326272 [info ]: Started scheduling
+13:57:41.326320 [info ]: Finished scheduling [  0.00s]
+13:57:41.326413 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [202ms]
+13:57:41.326460 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [207ms]
+13:57:41.327233 [info ]: Cached model count updated: 0 models (accurate)
+==================== 2026-12-29T13:57:43.013255Z | f2dda02a-a54c-4a7f-aa33-7299eabb8d07 ====================
+13:57:43.013339 [info ]: Started loading project
+13:57:43.014225 [info ]: Loading profiles.yml
+13:57:43.026894 [info ]: Finished loading project [  0.01s]
+13:57:43.043987 [info ]: Cached model count updated: 0 models (estimate)
+13:57:43.044013 [info ]: Cached model count updated: 0 models (accurate)
+13:57:43.044034 [info ]: Started scheduling
+13:57:43.044060 [info ]: Finished scheduling [  0.00s]
+13:57:43.044072 [debug]: Compilation - 0 nodes selected: {}
+13:57:43.044092 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+13:57:43.045110 [info ]: Started building task graph
+13:57:43.045150 [info ]: Finished building task graph [  0.00s]
+13:57:43.081961 [info ]: Started scheduling
+13:57:43.082022 [info ]: Finished scheduling [  0.00s]
+13:57:43.082101 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [68ms]
+13:57:43.082204 [info ]: Cached model count updated: 0 models (accurate)
+13:57:57.789613 [info ]: Loading profiles.yml
