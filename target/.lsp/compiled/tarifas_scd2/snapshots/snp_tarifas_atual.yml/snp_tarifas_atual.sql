@@ -1,1 +1,0 @@
-select * from 'data/tarifas_atual.parquet'
