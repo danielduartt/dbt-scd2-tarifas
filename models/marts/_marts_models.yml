@@ -1,0 +1,106 @@
+version: 2
+
+models:
+  - name: dim_tarifas
+    data_tests:
+      - dbt_utils.mutually_exclusive_ranges:
+          arguments:
+            lower_bound_column: valido_de
+            upper_bound_column: valido_ate
+            partition_by: tarifa_key
+            gaps: not_allowed
+    columns:
+      - name: tarifa_versao_key
+        description: "Chave de cada versão: tarifa_key + valido_de."
+        data_tests:
+          - unique
+          - not_null
+      - name: tarifa_key
+        description: "Chave da tarifa: empresa + banco + meio_pagamento."
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: "is_ultima_versao"
+      - name: tipo_mudanca
+        description: "Como o valor mudou em relação à versão anterior."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["inicial", "sem_alteracao", "zerada", "aumento", "reducao"]
+      - name: valido_de
+        description: "Início da vigência (inclusive)."
+      - name: valido_ate
+        description: "Fim da vigência (exclusivo). 9999-12-31 na última versão."
+      - name: is_ultima_versao
+        description: "True na versão mais recente de cada tarifa."
+
+  - name: fct_pagamentos
+    description: >
+      Um pagamento por linha, com a versão da tarifa vigente
+      na data do pagamento e o custo calculado.
+    data_tests:
+      - dbt_utils.equal_rowcount:
+          arguments:
+            compare_model: ref('stg_pagamentos')
+    columns:
+      - name: id_pagamento
+        data_tests:
+          - unique
+          - not_null
+      - name: tarifa_versao_key
+        description: "Versão da tarifa aplicada (chave da dim_tarifas)."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_tarifas')
+                field: tarifa_versao_key
+      - name: custo_tarifa
+        description: "Tarifa cobrada pelo pagamento, em R$."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                inclusive: true
+      - name: valor_liquido
+        description: "valor_pago - custo_tarifa."
+
+unit_tests:
+  - name: dim_tarifas_calcula_vigencia_e_tipo_de_mudanca
+    model: dim_tarifas
+    given:
+      - input: ref('stg_tarifas_contrato')
+        rows:
+          - {tarifa_key: "t1", valor_tarifa: 1.00, data_inicio: "2026-01-01"}
+          - {tarifa_key: "t1", valor_tarifa: 1.50, data_inicio: "2026-02-01"}
+          - {tarifa_key: "t1", valor_tarifa: 0.00, data_inicio: "2026-03-01"}
+          - {tarifa_key: "t1", valor_tarifa: 0.00, data_inicio: "2026-04-01"}
+    expect:
+      rows:
+        - {versao: 1, tipo_mudanca: "inicial",       valido_de: "2026-01-01", valido_ate: "2026-02-01", is_ultima_versao: false}
+        - {versao: 2, tipo_mudanca: "aumento",       valido_de: "2026-02-01", valido_ate: "2026-03-01", is_ultima_versao: false}
+        - {versao: 3, tipo_mudanca: "zerada",        valido_de: "2026-03-01", valido_ate: "2026-04-01", is_ultima_versao: false}
+        - {versao: 4, tipo_mudanca: "sem_alteracao", valido_de: "2026-04-01", valido_ate: "9999-12-31", is_ultima_versao: true}
+
+  - name: fct_pagamentos_usa_tarifa_vigente_no_dia_da_troca
+    description: >
+      A tarifa muda em 2026-03-01. O pagamento de 28/02 usa a versão antiga;
+      os de 01/03 e 02/03 usam a nova. Nenhum pagamento é duplicado.
+    model: fct_pagamentos
+    given:
+      - input: ref('stg_pagamentos')
+        rows:
+          - {id_pagamento: 1, tarifa_key: "t1", data_pagamento: "2026-02-28", valor_pago: 100.00}
+          - {id_pagamento: 2, tarifa_key: "t1", data_pagamento: "2026-03-01", valor_pago: 100.00}
+          - {id_pagamento: 3, tarifa_key: "t1", data_pagamento: "2026-03-02", valor_pago: 100.00}
+      - input: ref('dim_tarifas')
+        rows:
+          - {tarifa_key: "t1", tarifa_versao_key: "t1-v1", valor_tarifa: 1.00, valido_de: "2026-01-01", valido_ate: "2026-03-01"}
+          - {tarifa_key: "t1", tarifa_versao_key: "t1-v2", valor_tarifa: 2.00, valido_de: "2026-03-01", valido_ate: "9999-12-31"}
+    expect:
+      rows:
+        - {id_pagamento: 1, tarifa_versao_key: "t1-v1", custo_tarifa: 1.00, valor_liquido: 99.00}
+        - {id_pagamento: 2, tarifa_versao_key: "t1-v2", custo_tarifa: 2.00, valor_liquido: 98.00}
+        - {id_pagamento: 3, tarifa_versao_key: "t1-v2", custo_tarifa: 2.00, valor_liquido: 98.00}

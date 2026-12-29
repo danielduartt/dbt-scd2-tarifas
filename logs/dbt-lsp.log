@@ -1631,3 +1631,546 @@ Finished 'compile' with 1 error for target 'dev' [116ms]
 Processed: 1 model
 Summary: 1 total | 1 error
 14:29:13.302864 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:30:55.298239Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-29T14:30:55.298802Z | 821b4be4-d4b6-48ed-9a44-3f2f5451941b ====================
+14:30:55.298860 [info ]: Starting dbt LSP server
+14:30:55.298921 [info ]: Connecting to LSP client on port 8000
+14:30:55.301910 [info ]: Successfully connected to LSP client
+14:30:55.301947 [info ]: Creating LSP service...
+14:30:55.304167 [info ]: Creating LSP server...
+14:30:55.304197 [info ]: Starting LSP server...
+14:30:58.697025 [info ]: Loading profiles.yml
+==================== 2026-12-29T14:31:02.705206Z | 372d3901-0a97-4940-9821-1f3405885d6d ====================
+14:31:02.705676 [info ]: Started loading project
+14:31:02.708577 [info ]: Loading profiles.yml
+14:31:02.746881 [info ]: Loading packages.yml
+14:31:02.751000 [debug]:    Started loading packages
+14:31:02.773444 [debug]:     Loaded [  0.02s] packages
+14:31:02.776813 [info ]: Finished loading project [  0.07s]
+14:31:02.777989 [info ]: Started parsing (2 nodes)
+14:31:02.947397 [debug]:    Started building model nodes
+14:31:02.947433 [debug]:    Started building model nodes
+14:31:02.947480 [debug]:   Finished [  0.00s] building model nodes
+14:31:02.947526 [debug]:   Finished [  0.00s] building model nodes
+14:31:02.947393 [debug]:    Started building model nodes
+14:31:02.947661 [debug]:   Finished [  0.00s] building model nodes
+14:31:02.948509 [debug]:    Started resolving data tests
+14:31:02.948622 [debug]:   Finished [  0.00s] resolving data tests
+14:31:02.948767 [debug]:    Started resolving data tests
+14:31:02.948837 [debug]:   Finished [  0.00s] resolving data tests
+14:31:02.949090 [debug]:    Started resolving data tests
+14:31:02.949184 [debug]:   Finished [  0.00s] resolving data tests
+14:31:02.953500 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:31:02.968025 [debug]:    Started building model nodes
+14:31:02.969174 [debug]:   Finished [  0.00s] building model nodes
+14:31:02.970062 [debug]:    Started resolving data tests
+14:31:02.970118 [debug]:   Finished [  0.00s] resolving data tests
+14:31:02.970532 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.01s]
+14:31:02.971138 [debug]:    Started typechecking macros
+14:31:03.500985 [debug]:   Finished [  0.53s] typechecking macros
+14:31:03.515677 [info ]: Finished parsing [  0.74s] (2 nodes, 0 skipped, 0 errors)
+14:31:03.517856 [info ]: Cached model count updated: 1 models (estimate)
+14:31:03.518210 [info ]: Cached model count updated: 1 models (accurate)
+14:31:03.518471 [info ]: Started scheduling
+14:31:03.541936 [info ]: Finished scheduling [  0.02s]
+14:31:03.542090 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:03.542401 [info ]: Started scheduling
+14:31:03.542475 [info ]: Finished scheduling [  0.00s]
+14:31:03.542790 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "tarifas", schema: "raw", table: "tarifas_contrato" }) and interval: None
+14:31:03.850707 [info ]: Started building task graph
+14:31:03.851223 [info ]: Finished building task graph [  0.00s]
+14:31:04.117869 [info ]: Started rendering (1 nodes)
+14:31:04.117987 [info ]: Started model main.stg_tarifas_contrato
+14:31:04.118049 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:04.134676 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:04.135498 [debug]: Finished rendering [  0.02s] model main.stg_tarifas_contrato [success]
+14:31:04.135576 [info ]: Finished rendering [  0.02s] (1 nodes, 0 skipped, 0 errors)
+14:31:04.135727 [info ]: Started analyzing (1 nodes)
+14:31:04.135760 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:04.197325 [debug]: Finished analyzing [  0.06s] model main.stg_tarifas_contrato [success]
+14:31:04.197376 [info ]: Finished analyzing [  0.06s] (1 nodes, 0 skipped, 0 errors)
+14:31:04.197391 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.08s]
+14:31:04.206982 [info ]: Started scheduling
+14:31:04.207088 [info ]: Finished scheduling [  0.00s]
+14:31:04.207897 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [1.5s]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:31:04.208313 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:31:10.521961Z | fc5bda6d-9f2c-4a18-9732-50fa4a1a6b5d ====================
+14:31:10.522093 [info ]: Started loading project
+14:31:10.526183 [info ]: Loading profiles.yml
+14:31:10.544674 [info ]: Finished loading project [  0.02s]
+14:31:10.622060 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [100ms]
+14:31:10.622250 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:31:12.536041Z | 513e3ce3-619f-4114-a9b8-79d873f1f18b ====================
+14:31:12.536216 [info ]: Started loading project
+14:31:12.537622 [info ]: Loading profiles.yml
+14:31:12.549627 [info ]: Finished loading project [  0.01s]
+14:31:12.601646 [info ]: Cached model count updated: 1 models (estimate)
+14:31:12.601688 [info ]: Cached model count updated: 1 models (accurate)
+14:31:12.601733 [info ]: Started scheduling
+14:31:12.601814 [info ]: Finished scheduling [  0.00s]
+14:31:12.601846 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:12.737690 [info ]: Started building task graph
+14:31:12.737793 [info ]: Finished building task graph [  0.00s]
+14:31:12.896676 [info ]: Started rendering (1 nodes)
+14:31:12.896747 [info ]: Started model main.stg_tarifas_contrato
+14:31:12.896780 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:12.899955 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:12.900195 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:12.900240 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:31:12.900281 [info ]: Started analyzing (1 nodes)
+14:31:12.900300 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:12.901714 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:12.901756 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:31:12.901773 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.00s]
+14:31:12.912457 [info ]: Started scheduling
+14:31:12.912556 [info ]: Finished scheduling [  0.00s]
+14:31:12.912774 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [376ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:31:12.913264 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-12-29T14:31:15.552642Z | 3ae9cd59-9016-45b9-8a29-ab0231257b2a ====================
+14:31:15.552810 [info ]: Started loading project
+14:31:15.554878 [info ]: Loading profiles.yml
+14:31:15.573145 [info ]: Finished loading project [  0.02s]
+==================== 2026-12-29T14:31:15.578097Z | f79f6788-7551-4ecf-b312-eadf020d776d ====================
+14:31:15.578263 [info ]: Started loading project
+14:31:15.580534 [info ]: Loading profiles.yml
+14:31:15.616127 [info ]: Loading packages.yml
+14:31:15.618449 [debug]:    Started loading packages
+14:31:15.646763 [debug]:     Loaded [  0.03s] packages
+14:31:15.648817 [info ]: Finished loading project [  0.07s]
+14:31:15.649302 [info ]: Started parsing (3 nodes)
+14:31:15.792414 [debug]:    Started building model nodes
+14:31:15.792414 [debug]:    Started building model nodes
+14:31:15.792414 [debug]:    Started building model nodes
+14:31:15.792482 [debug]:   Finished [  0.00s] building model nodes
+14:31:15.792518 [debug]:   Finished [  0.00s] building model nodes
+14:31:15.792534 [debug]:   Finished [  0.00s] building model nodes
+14:31:15.793731 [debug]:    Started resolving data tests
+14:31:15.793830 [debug]:   Finished [  0.00s] resolving data tests
+14:31:15.793914 [debug]:    Started resolving data tests
+14:31:15.794003 [debug]:    Started resolving data tests
+14:31:15.794035 [debug]:   Finished [  0.00s] resolving data tests
+14:31:15.794125 [debug]:   Finished [  0.00s] resolving data tests
+14:31:15.798419 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:31:15.802839 [debug]: Finished parsing models/staging/stg_pagamentos.sql [  0.00s]
+14:31:15.805740 [debug]:    Started building model nodes
+14:31:15.808031 [debug]:   Finished [  0.00s] building model nodes
+14:31:15.809562 [debug]:    Started resolving data tests
+14:31:15.809657 [debug]:   Finished [  0.00s] resolving data tests
+14:31:15.810126 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.01s]
+14:31:15.811361 [debug]:    Started typechecking macros
+14:31:16.417248 [debug]:   Finished [  0.61s] typechecking macros
+14:31:16.420391 [info ]: Finished parsing [  0.77s] (3 nodes, 0 skipped, 0 errors)
+14:31:16.421767 [info ]: Cached model count updated: 2 models (estimate)
+14:31:16.421824 [info ]: Cached model count updated: 2 models (accurate)
+14:31:16.421889 [info ]: Started scheduling
+14:31:16.421950 [info ]: Finished scheduling [  0.00s]
+14:31:16.421997 [debug]: Compilation - 0 nodes selected: {}
+14:31:16.422156 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:31:16.422240 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:31:16.422481 [info ]: Started scheduling
+14:31:16.422594 [info ]: Finished scheduling [  0.00s]
+14:31:16.422830 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "tarifas", schema: "raw", table: "tarifas_contrato" }) and interval: None
+14:31:16.702062 [info ]: Started building task graph
+14:31:16.702147 [info ]: Finished building task graph [  0.00s]
+14:31:17.050518 [info ]: Started scheduling
+14:31:17.050722 [info ]: Finished scheduling [  0.00s]
+14:31:17.066037 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [1.5s]
+14:31:17.066326 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [1.5s]
+14:31:17.073515 [info ]: Cached model count updated: 2 models (accurate)
+14:31:18.402591 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-29T14:31:18.779304Z | 41f4acdc-f342-4fc3-bb37-768641d51866 ====================
+14:31:18.779471 [info ]: Started loading project
+14:31:18.781312 [info ]: Loading profiles.yml
+14:31:18.795066 [info ]: Finished loading project [  0.02s]
+14:31:18.835312 [info ]: Cached model count updated: 2 models (estimate)
+14:31:18.835354 [info ]: Cached model count updated: 2 models (accurate)
+14:31:18.835398 [info ]: Started scheduling
+14:31:18.835476 [info ]: Finished scheduling [  0.00s]
+14:31:18.835504 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:18.945509 [info ]: Started building task graph
+14:31:18.945591 [info ]: Finished building task graph [  0.00s]
+14:31:19.075969 [info ]: Started rendering (1 nodes)
+14:31:19.076028 [info ]: Started model main.stg_tarifas_contrato
+14:31:19.076048 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:19.083530 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:19.092354 [debug]: Finished rendering [  0.02s] model main.stg_tarifas_contrato [success]
+14:31:19.092415 [info ]: Finished rendering [  0.02s] (1 nodes, 0 skipped, 0 errors)
+14:31:19.092460 [info ]: Started analyzing (1 nodes)
+14:31:19.092480 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:19.094079 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:19.094120 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:31:19.094133 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 1 in 0.02s]
+14:31:19.100417 [info ]: Started scheduling
+14:31:19.100509 [info ]: Finished scheduling [  0.00s]
+14:31:19.100660 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [321ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:31:19.101149 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:32.468932Z | 45c1d8cf-1cc6-4c79-a13e-0781fecccb77 ====================
+14:31:32.469156 [info ]: Started loading project
+14:31:32.470808 [info ]: Loading profiles.yml
+14:31:32.481602 [info ]: Finished loading project [  0.01s]
+14:31:32.526638 [info ]: Cached model count updated: 2 models (estimate)
+14:31:32.526678 [info ]: Cached model count updated: 2 models (accurate)
+14:31:32.526723 [info ]: Started scheduling
+14:31:32.527940 [info ]: Finished scheduling [  0.00s]
+14:31:32.527982 [debug]: Compilation - 0 nodes selected: {}
+14:31:32.528034 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.tarifas_scd2.stg_pagamentos' does not match any enabled nodes
+14:31:32.528053 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:31:32.632445 [info ]: Started building task graph
+14:31:32.632509 [info ]: Finished building task graph [  0.00s]
+14:31:32.833078 [info ]: Started scheduling
+14:31:32.833152 [info ]: Finished scheduling [  0.00s]
+14:31:32.833264 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [364ms]
+14:31:32.833337 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:33.678476Z | cca27c04-8dfb-42c3-908a-d688393a42fe ====================
+14:31:33.678589 [info ]: Started loading project
+14:31:33.679500 [info ]: Loading profiles.yml
+14:31:33.709387 [info ]: Started parsing (1 nodes)
+14:31:33.782845 [info ]: Finished loading project [  0.10s]
+14:31:33.785463 [debug]:    Started building model nodes
+14:31:33.785508 [debug]:   Finished [  0.00s] building model nodes
+14:31:33.785680 [debug]:    Started building model nodes
+14:31:33.785732 [debug]:   Finished [  0.00s] building model nodes
+14:31:33.786072 [debug]:    Started building model nodes
+14:31:33.786111 [debug]:   Finished [  0.00s] building model nodes
+14:31:33.786503 [debug]:    Started resolving data tests
+14:31:33.786570 [debug]:   Finished [  0.00s] resolving data tests
+14:31:33.787049 [debug]:    Started resolving data tests
+14:31:33.787131 [debug]:   Finished [  0.00s] resolving data tests
+14:31:33.787348 [debug]:    Started resolving data tests
+14:31:33.787440 [debug]:   Finished [  0.00s] resolving data tests
+14:31:33.792778 [debug]:    Started building model nodes
+14:31:33.793397 [debug]:   Finished [  0.00s] building model nodes
+14:31:33.794076 [debug]:    Started resolving data tests
+14:31:33.794125 [debug]:   Finished [  0.00s] resolving data tests
+14:31:33.794673 [debug]: Finished parsing models/staging/stg_pagamentos.sql [  0.00s]
+14:31:33.795386 [debug]:    Started typechecking macros
+14:31:34.060709 [debug]:   Finished [  0.27s] typechecking macros
+14:31:34.063091 [info ]: Finished parsing [  0.35s] (1 nodes, 0 skipped, 0 errors)
+14:31:34.066694 [info ]: Cached model count updated: 2 models (estimate)
+14:31:34.066725 [info ]: Cached model count updated: 2 models (accurate)
+14:31:34.066765 [info ]: Started scheduling
+14:31:34.066837 [info ]: Finished scheduling [  0.00s]
+14:31:34.066860 [debug]: Compilation - 1 nodes selected: {"model.tarifas_scd2.stg_pagamentos"}
+14:31:34.131483 [info ]: Started building task graph
+14:31:34.131554 [info ]: Finished building task graph [  0.00s]
+14:31:34.186320 [info ]: Started rendering (1 nodes)
+14:31:34.186366 [info ]: Started model main.stg_pagamentos
+14:31:34.186379 [debug]: Started rendering model main.stg_pagamentos
+14:31:34.193069 [debug]: Compiled SQL for node model.tarifas_scd2.stg_pagamentos at target\.lsp\compiled\tarifas_scd2\models\staging\stg_pagamentos.sql
+14:31:34.193307 [debug]: Finished rendering [  0.01s] model main.stg_pagamentos [success]
+14:31:34.193334 [info ]: Finished rendering [  0.01s] (1 nodes, 0 skipped, 0 errors)
+14:31:34.193362 [info ]: Started analyzing (1 nodes)
+14:31:34.193370 [debug]: Started analyzing model main.stg_pagamentos
+14:31:34.195630 [debug]: Finished analyzing [  0.00s] model main.stg_pagamentos [success]
+14:31:34.195669 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:31:34.195681 [info ]:  Succeeded model main.stg_pagamentos (view) [1 of 1 in 0.01s]
+14:31:34.200094 [info ]: Started scheduling
+14:31:34.200189 [info ]: Finished scheduling [  0.00s]
+14:31:34.201155 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [522ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+14:31:34.201276 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:34.575730Z | 50e31552-d578-4165-8381-39e0730f8f10 ====================
+14:31:34.575830 [info ]: Started loading project
+14:31:34.576708 [info ]: Loading profiles.yml
+14:31:34.588559 [info ]: Finished loading project [  0.01s]
+14:31:34.625515 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [49ms]
+14:31:34.625627 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:36.306886Z | eb9dad84-7461-480d-a1b8-03f81e684921 ====================
+14:31:36.306976 [info ]: Started loading project
+14:31:36.307706 [info ]: Loading profiles.yml
+14:31:36.316707 [info ]: Finished loading project [  0.01s]
+14:31:36.340760 [info ]: Cached model count updated: 2 models (estimate)
+14:31:36.340789 [info ]: Cached model count updated: 2 models (accurate)
+14:31:36.340823 [info ]: Started scheduling
+14:31:36.340903 [info ]: Finished scheduling [  0.00s]
+14:31:36.340924 [debug]: Compilation - 2 nodes selected: {"model.tarifas_scd2.stg_pagamentos", "model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:36.396789 [info ]: Started building task graph
+14:31:36.396860 [info ]: Finished building task graph [  0.00s]
+14:31:36.485937 [info ]: Started rendering (2 nodes)
+14:31:36.486001 [info ]: Started model main.stg_tarifas_contrato
+14:31:36.486021 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:36.486116 [info ]: Started model main.stg_pagamentos
+14:31:36.486186 [debug]: Started rendering model main.stg_pagamentos
+14:31:36.488564 [debug]: Compiled SQL for node model.tarifas_scd2.stg_pagamentos at target\.lsp\compiled\tarifas_scd2\models\staging\stg_pagamentos.sql
+14:31:36.489253 [debug]: Finished rendering [  0.00s] model main.stg_pagamentos [success]
+14:31:36.489329 [info ]: Started analyzing (2 nodes)
+14:31:36.489349 [debug]: Started analyzing model main.stg_pagamentos
+14:31:36.491058 [debug]: Finished analyzing [  0.00s] model main.stg_pagamentos [success]
+14:31:36.491117 [info ]:  Succeeded model main.stg_pagamentos (view) [2 of 2 in 0.00s]
+14:31:36.494589 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:36.494887 [debug]: Finished rendering [  0.01s] model main.stg_tarifas_contrato [success]
+14:31:36.494932 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+14:31:36.494970 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:36.496733 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:36.496775 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+14:31:36.496793 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 2 in 0.01s]
+14:31:36.504285 [info ]: Started scheduling
+14:31:36.504395 [info ]: Finished scheduling [  0.00s]
+14:31:36.504584 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [197ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+14:31:36.505062 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:36.827847Z | f39185ef-afdd-4e7b-aaea-f67f96aba263 ====================
+14:31:36.827943 [info ]: Started loading project
+14:31:36.828692 [info ]: Loading profiles.yml
+14:31:36.838982 [info ]: Finished loading project [  0.01s]
+14:31:36.862407 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [34ms]
+14:31:36.862505 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:38.548519Z | 29f7284a-4670-4893-88d7-81fa73b3cecb ====================
+14:31:38.548633 [info ]: Started loading project
+14:31:38.549679 [info ]: Loading profiles.yml
+14:31:38.556830 [info ]: Finished loading project [  0.01s]
+14:31:38.581140 [info ]: Cached model count updated: 2 models (estimate)
+14:31:38.581172 [info ]: Cached model count updated: 2 models (accurate)
+14:31:38.581208 [info ]: Started scheduling
+14:31:38.581274 [info ]: Finished scheduling [  0.00s]
+14:31:38.581296 [debug]: Compilation - 2 nodes selected: {"model.tarifas_scd2.stg_pagamentos", "model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:38.643259 [info ]: Started building task graph
+14:31:38.643337 [info ]: Finished building task graph [  0.00s]
+14:31:38.694958 [info ]: Started rendering (2 nodes)
+14:31:38.695002 [info ]: Started model main.stg_tarifas_contrato
+14:31:38.695014 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:38.695042 [info ]: Started model main.stg_pagamentos
+14:31:38.695049 [debug]: Started rendering model main.stg_pagamentos
+14:31:38.696320 [debug]: Compiled SQL for node model.tarifas_scd2.stg_pagamentos at target\.lsp\compiled\tarifas_scd2\models\staging\stg_pagamentos.sql
+14:31:38.696496 [debug]: Finished rendering [  0.00s] model main.stg_pagamentos [success]
+14:31:38.696539 [info ]: Started analyzing (2 nodes)
+14:31:38.696549 [debug]: Started analyzing model main.stg_pagamentos
+14:31:38.697511 [debug]: Finished analyzing [  0.00s] model main.stg_pagamentos [success]
+14:31:38.697537 [info ]:  Succeeded model main.stg_pagamentos (view) [2 of 2 in 0.00s]
+14:31:38.697966 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:38.698100 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:38.698118 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+14:31:38.698136 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:38.698945 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:38.698961 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+14:31:38.698971 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 2 in 0.00s]
+14:31:38.703243 [info ]: Started scheduling
+14:31:38.703349 [info ]: Finished scheduling [  0.00s]
+14:31:38.703466 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [154ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+14:31:38.703797 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:47.188258Z | 49eab111-fde3-4ca7-a33e-98a8e95fbf62 ====================
+14:31:47.188396 [info ]: Started loading project
+14:31:47.189675 [info ]: Loading profiles.yml
+14:31:47.200390 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-29T14:31:47.204363Z | 3ba40298-932d-4878-b944-07db95270e76 ====================
+14:31:47.204470 [info ]: Started loading project
+14:31:47.206025 [info ]: Loading profiles.yml
+14:31:47.227222 [info ]: Loading packages.yml
+14:31:47.229760 [debug]:    Started loading packages
+14:31:47.248658 [debug]:     Loaded [  0.02s] packages
+14:31:47.249797 [info ]: Finished loading project [  0.05s]
+14:31:47.250155 [info ]: Started parsing (4 nodes)
+14:31:47.380060 [debug]:    Started building model nodes
+14:31:47.380105 [debug]:   Finished [  0.00s] building model nodes
+14:31:47.380267 [debug]:    Started building model nodes
+14:31:47.380316 [debug]:   Finished [  0.00s] building model nodes
+14:31:47.380370 [debug]:    Started building model nodes
+14:31:47.380413 [debug]:   Finished [  0.00s] building model nodes
+14:31:47.381129 [debug]:    Started resolving data tests
+14:31:47.381206 [debug]:   Finished [  0.00s] resolving data tests
+14:31:47.381424 [debug]:    Started resolving data tests
+14:31:47.381502 [debug]:   Finished [  0.00s] resolving data tests
+14:31:47.381503 [debug]:    Started resolving data tests
+14:31:47.381570 [debug]:   Finished [  0.00s] resolving data tests
+14:31:47.384468 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+14:31:47.384827 [debug]: Finished parsing models/staging/_stg_models.yml [  0.00s]
+14:31:47.389346 [debug]: Finished parsing models/staging/stg_pagamentos.sql [  0.00s]
+14:31:47.392630 [debug]:    Started building model nodes
+14:31:47.393770 [debug]:   Finished [  0.00s] building model nodes
+14:31:47.394371 [debug]:    Started resolving data tests
+14:31:47.394429 [debug]:   Finished [  0.00s] resolving data tests
+14:31:47.394699 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.01s]
+14:31:47.395469 [debug]:    Started typechecking macros
+14:31:47.738206 [debug]:   Finished [  0.34s] typechecking macros
+14:31:47.740461 [info ]: Finished parsing [  0.49s] (4 nodes, 0 skipped, 0 errors)
+14:31:47.741094 [info ]: Cached model count updated: 2 models (estimate)
+14:31:47.741119 [info ]: Cached model count updated: 2 models (accurate)
+14:31:47.741152 [info ]: Started scheduling
+14:31:47.741197 [info ]: Finished scheduling [  0.00s]
+14:31:47.741216 [debug]: Compilation - 0 nodes selected: {}
+14:31:47.741241 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:31:47.741261 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:31:47.741339 [info ]: Started scheduling
+14:31:47.741385 [info ]: Finished scheduling [  0.00s]
+14:31:47.741511 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "tarifas", schema: "raw", table: "pagamentos" }) and interval: None
+14:31:47.741525 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "tarifas", schema: "raw", table: "tarifas_contrato" }) and interval: None
+14:31:47.833970 [info ]: Started building task graph
+14:31:47.834036 [info ]: Finished building task graph [  0.00s]
+14:31:48.093650 [info ]: Started scheduling
+14:31:48.093774 [info ]: Finished scheduling [  0.00s]
+14:31:48.094022 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [889ms]
+14:31:48.094123 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [905ms]
+14:31:48.097699 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:49.783730Z | 3c6aaa42-2f45-499d-8702-45c840786781 ====================
+14:31:49.783838 [info ]: Started loading project
+14:31:49.785120 [info ]: Loading profiles.yml
+14:31:49.792832 [info ]: Finished loading project [  0.01s]
+14:31:49.818211 [info ]: Cached model count updated: 2 models (estimate)
+14:31:49.818238 [info ]: Cached model count updated: 2 models (accurate)
+14:31:49.818269 [info ]: Started scheduling
+14:31:49.818325 [info ]: Finished scheduling [  0.00s]
+14:31:49.818344 [debug]: Compilation - 2 nodes selected: {"model.tarifas_scd2.stg_pagamentos", "model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:49.864559 [info ]: Started building task graph
+14:31:49.864628 [info ]: Finished building task graph [  0.00s]
+14:31:49.913324 [info ]: Started rendering (2 nodes)
+14:31:49.913361 [info ]: Started model main.stg_tarifas_contrato
+14:31:49.913371 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:49.913393 [info ]: Started model main.stg_pagamentos
+14:31:49.913398 [debug]: Started rendering model main.stg_pagamentos
+14:31:49.917617 [debug]: Compiled SQL for node model.tarifas_scd2.stg_pagamentos at target\.lsp\compiled\tarifas_scd2\models\staging\stg_pagamentos.sql
+14:31:49.917836 [debug]: Finished rendering [  0.00s] model main.stg_pagamentos [success]
+14:31:49.917875 [info ]: Started analyzing (2 nodes)
+14:31:49.917886 [debug]: Started analyzing model main.stg_pagamentos
+14:31:49.919416 [debug]: Finished analyzing [  0.00s] model main.stg_pagamentos [success]
+14:31:49.919490 [info ]:  Succeeded model main.stg_pagamentos (view) [2 of 2 in 0.01s]
+14:31:49.919882 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:49.920221 [debug]: Finished rendering [  0.01s] model main.stg_tarifas_contrato [success]
+14:31:49.920257 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+14:31:49.920289 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:49.921675 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:49.921717 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+14:31:49.921733 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 2 in 0.01s]
+14:31:49.926951 [info ]: Started scheduling
+14:31:49.927010 [info ]: Finished scheduling [  0.00s]
+14:31:49.927105 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [143ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+14:31:49.927654 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:49.979495Z | a17e9766-a88d-417d-b599-d7b4aa6d4b90 ====================
+14:31:49.979574 [info ]: Started loading project
+14:31:49.980194 [info ]: Loading profiles.yml
+14:31:49.988740 [info ]: Started parsing (3 nodes)
+14:31:50.034537 [info ]: Finished loading project [  0.05s]
+14:31:50.035531 [debug]:    Started building model nodes
+14:31:50.035564 [debug]:   Finished [  0.00s] building model nodes
+14:31:50.035712 [debug]:    Started building model nodes
+14:31:50.035733 [debug]:   Finished [  0.00s] building model nodes
+14:31:50.036275 [debug]:    Started resolving data tests
+14:31:50.036325 [debug]:   Finished [  0.00s] resolving data tests
+14:31:50.036410 [debug]:    Started building model nodes
+14:31:50.036451 [debug]:   Finished [  0.00s] building model nodes
+14:31:50.036852 [debug]:    Started resolving data tests
+14:31:50.036906 [debug]:   Finished [  0.00s] resolving data tests
+14:31:50.037377 [debug]:    Started resolving data tests
+14:31:50.037471 [debug]:   Finished [  0.00s] resolving data tests
+14:31:50.039978 [debug]: Finished parsing models/staging/_stg_models.yml [  0.00s]
+14:31:50.046415 [debug]: Finished parsing models/staging/stg_pagamentos.sql [  0.00s]
+14:31:50.047543 [debug]:    Started building model nodes
+14:31:50.048759 [debug]:   Finished [  0.00s] building model nodes
+14:31:50.049700 [debug]:    Started resolving data tests
+14:31:50.049746 [debug]:   Finished [  0.00s] resolving data tests
+14:31:50.049953 [debug]: Finished parsing models/staging/stg_tarifas_contrato.sql [  0.00s]
+14:31:50.050481 [debug]:    Started typechecking macros
+14:31:50.189853 [debug]: Ignoring unsupported LSP notification
+14:31:50.272129 [debug]:   Finished [  0.22s] typechecking macros
+14:31:50.275519 [info ]: Finished parsing [  0.29s] (3 nodes, 0 skipped, 0 errors)
+14:31:50.277657 [info ]: Cached model count updated: 2 models (estimate)
+14:31:50.277688 [info ]: Cached model count updated: 2 models (accurate)
+14:31:50.277729 [info ]: Started scheduling
+14:31:50.277817 [info ]: Finished scheduling [  0.00s]
+14:31:50.277839 [debug]: Compilation - 2 nodes selected: {"model.tarifas_scd2.stg_pagamentos", "model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:50.337836 [info ]: Started building task graph
+14:31:50.337958 [info ]: Finished building task graph [  0.00s]
+14:31:50.391129 [info ]: Started rendering (2 nodes)
+14:31:50.391176 [info ]: Started model main.stg_tarifas_contrato
+14:31:50.391192 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:50.391222 [info ]: Started model main.stg_pagamentos
+14:31:50.391231 [debug]: Started rendering model main.stg_pagamentos
+14:31:50.398069 [debug]: Compiled SQL for node model.tarifas_scd2.stg_pagamentos at target\.lsp\compiled\tarifas_scd2\models\staging\stg_pagamentos.sql
+14:31:50.398095 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:50.398506 [debug]: Finished rendering [  0.01s] model main.stg_tarifas_contrato [success]
+14:31:50.398563 [info ]: Started analyzing (2 nodes)
+14:31:50.398576 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:50.398606 [debug]: Finished rendering [  0.01s] model main.stg_pagamentos [success]
+14:31:50.398619 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+14:31:50.398630 [debug]: Started analyzing model main.stg_pagamentos
+14:31:50.400425 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:50.400528 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 2 in 0.01s]
+14:31:50.400580 [debug]: Finished analyzing [  0.00s] model main.stg_pagamentos [success]
+14:31:50.400592 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+14:31:50.400604 [info ]:  Succeeded model main.stg_pagamentos (view) [2 of 2 in 0.01s]
+14:31:50.407225 [info ]: Started scheduling
+14:31:50.407297 [info ]: Finished scheduling [  0.00s]
+14:31:50.407935 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [428ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+14:31:50.408063 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-12-29T14:31:52.111654Z | 1635d5eb-88cd-43f9-ba98-bacba16fd3b9 ====================
+14:31:52.111823 [info ]: Started loading project
+14:31:52.112515 [info ]: Loading profiles.yml
+14:31:52.132035 [info ]: Finished loading project [  0.02s]
+14:31:52.173028 [info ]: Cached model count updated: 2 models (estimate)
+14:31:52.173066 [info ]: Cached model count updated: 2 models (accurate)
+14:31:52.173157 [info ]: Started scheduling
+14:31:52.173327 [info ]: Finished scheduling [  0.00s]
+14:31:52.173363 [debug]: Compilation - 2 nodes selected: {"model.tarifas_scd2.stg_pagamentos", "model.tarifas_scd2.stg_tarifas_contrato"}
+14:31:52.226064 [info ]: Started building task graph
+14:31:52.226133 [info ]: Finished building task graph [  0.00s]
+14:31:52.268102 [info ]: Started rendering (2 nodes)
+14:31:52.268142 [info ]: Started model main.stg_tarifas_contrato
+14:31:52.268153 [debug]: Started rendering model main.stg_tarifas_contrato
+14:31:52.268181 [info ]: Started model main.stg_pagamentos
+14:31:52.268193 [debug]: Started rendering model main.stg_pagamentos
+14:31:52.269361 [debug]: Compiled SQL for node model.tarifas_scd2.stg_pagamentos at target\.lsp\compiled\tarifas_scd2\models\staging\stg_pagamentos.sql
+14:31:52.269648 [debug]: Finished rendering [  0.00s] model main.stg_pagamentos [success]
+14:31:52.269693 [info ]: Started analyzing (2 nodes)
+14:31:52.269703 [debug]: Started analyzing model main.stg_pagamentos
+14:31:52.270921 [debug]: Compiled SQL for node model.tarifas_scd2.stg_tarifas_contrato at target\.lsp\compiled\tarifas_scd2\models\staging\stg_tarifas_contrato.sql
+14:31:52.271124 [debug]: Finished rendering [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:52.271169 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+14:31:52.271203 [debug]: Started analyzing model main.stg_tarifas_contrato
+14:31:52.271251 [debug]: Finished analyzing [  0.00s] model main.stg_pagamentos [success]
+14:31:52.271276 [info ]:  Succeeded model main.stg_pagamentos (view) [2 of 2 in 0.00s]
+14:31:52.272681 [debug]: Finished analyzing [  0.00s] model main.stg_tarifas_contrato [success]
+14:31:52.272719 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+14:31:52.272730 [info ]:  Succeeded model main.stg_tarifas_contrato (view) [1 of 2 in 0.00s]
+14:31:52.276667 [info ]: Started scheduling
+14:31:52.276725 [info ]: Finished scheduling [  0.00s]
+14:31:52.276814 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [165ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+14:31:52.277016 [info ]: Cached model count updated: 2 models (accurate)
